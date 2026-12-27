@@ -1,0 +1,2 @@
+41247a3a55701dd36b4dd89d7e788721f6f85fe4c6ad68c9ac2ad505a77a41f2  poi-plugin-task-planner.zip
+405fcff9d34f2a64d47f09f52ccad0681635e765d1cacd405ab02dd2e0431164  sortie-atlas.zip

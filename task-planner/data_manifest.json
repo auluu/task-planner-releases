@@ -1,0 +1,53 @@
+{
+  "manifest_revision": 6,
+  "release_id": 6,
+  "data_version": "2026.12.28.6",
+  "updated_at": "2026-12-27T18:07:39.212Z",
+  "summary": "更新 HTML 与 poi v0.26.0，更新资料 2026.12.28.6（任务 281 项，海图 37 张）",
+  "schema_version": 1,
+  "parser_version": "snapshot-1",
+  "version_complete": true,
+  "min_client": {
+    "html": "0.26.0",
+    "poi": "0.26.0",
+    "chromium": null
+  },
+  "client_releases": {
+    "html": {
+      "version": "0.26.0",
+      "available": true
+    },
+    "poi": {
+      "version": "0.26.0",
+      "available": true
+    },
+    "chromium": {
+      "version": "0.26.0",
+      "available": false
+    }
+  },
+  "capabilities": [
+    "goals-v1",
+    "routes-v1",
+    "equipment-v1",
+    "rewards-v1",
+    "limited-events-v1"
+  ],
+  "sources": {
+    "quests": "2026/12/24/01",
+    "maps": "2026/07/28/02",
+    "branches": "2026-12-25",
+    "selector": "2026/08/21/03"
+  },
+  "files": {
+    "public-data.json": {
+      "bytes": 629225,
+      "sha256": "e4e9e213fb4bc7ae1d0581e165b4a19ef228d5a2d7534c595fa9ebcebe7bf6c3"
+    },
+    "questRefs.json": {
+      "bytes": 6692,
+      "sha256": "615df0f1bd418df436bd987dc5c93d73807810c704317d92bdb32401ac8abfdf"
+    }
+  },
+  "program_sha256": "422589448a35842192c2e7485755f72880d58900dbe4226e62ce49aca728776e"
+}

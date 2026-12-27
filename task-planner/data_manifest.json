@@ -1,9 +1,9 @@
 {
-  "manifest_revision": 7,
+  "manifest_revision": 8,
   "release_id": 6,
   "data_version": "2026.12.28.6",
-  "updated_at": "2026-12-27T20:26:30.773Z",
-  "summary": "更新 HTML、poi、Chrome / Edge v0.27.0",
+  "updated_at": "2026-12-27T20:33:37.023Z",
+  "summary": "更新 HTML、poi、Chrome / Edge v0.27.1",
   "schema_version": 1,
   "parser_version": "snapshot-1",
   "version_complete": true,
@@ -14,15 +14,15 @@
   },
   "client_releases": {
     "html": {
-      "version": "0.27.0",
+      "version": "0.27.1",
       "available": true
     },
     "poi": {
-      "version": "0.27.0",
+      "version": "0.27.1",
       "available": true
     },
     "chromium": {
-      "version": "0.27.0",
+      "version": "0.27.1",
       "available": true
     }
   },
@@ -49,5 +49,5 @@
       "sha256": "615df0f1bd418df436bd987dc5c93d73807810c704317d92bdb32401ac8abfdf"
     }
   },
-  "program_sha256": "23ad81ad98292854089dc9e5ce13c7035640d346827c81e39d77464c79a27687"
+  "program_sha256": "7fd0bdb7dd186a39400c6f55b2e66d5e286d0e367734e544592cb166c89b2a4f"
 }

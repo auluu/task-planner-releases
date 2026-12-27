@@ -1,3 +1,4 @@
 # 发布历史
 
-- 2026-12-28　更新 HTML 与 poi v0.26.0，更新资料 2026.12.28.6（任务 281 项，海图 37 张） · [HTML](https://raw.githubusercontent.com/auluu/task-planner-releases/main/downloads/sortie-atlas.zip) · [poi](https://raw.githubusercontent.com/auluu/task-planner-releases/main/downloads/poi-plugin-task-planner.zip) · [SHA-256](https://raw.githubusercontent.com/auluu/task-planner-releases/main/downloads/SHA256SUMS.txt)
+- 2026-12-28　更新 HTML、poi、Chrome / Edge v0.27.0 · [下载整包与校验文件](https://github.com/auluu/task-planner-releases/releases/tag/v0.27.0)
+- 2026-12-28　更新 HTML 与 poi v0.26.0，更新资料 2026.12.28.6（任务 281 项，海图 37 张） · [HTML](https://raw.githubusercontent.com/auluu/task-planner-releases/4f9b5b889c642a58ce5407c664f05ede83b8d34a/downloads/sortie-atlas.zip) · [poi](https://raw.githubusercontent.com/auluu/task-planner-releases/4f9b5b889c642a58ce5407c664f05ede83b8d34a/downloads/poi-plugin-task-planner.zip) · [SHA-256](https://raw.githubusercontent.com/auluu/task-planner-releases/4f9b5b889c642a58ce5407c664f05ede83b8d34a/downloads/SHA256SUMS.txt)

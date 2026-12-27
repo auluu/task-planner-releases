@@ -4,7 +4,7 @@
 
 ## 安装和第一次读取
 
-1. 下载 [poi-plugin-task-planner.zip](https://raw.githubusercontent.com/auluu/task-planner-releases/main/downloads/poi-plugin-task-planner.zip)。回到母港后退出 poi，解压安装包。
+1. 下载 [poi-plugin-task-planner.zip](https://github.com/auluu/task-planner-releases/releases/latest/download/poi-plugin-task-planner.zip)。回到母港后退出 poi，解压安装包。
 2. 将里面的 `poi-plugin-task-planner` 文件夹放入 poi 用户目录下的 `plugins-extra/node_modules/`。Windows 默认可在资源管理器地址栏输入 `%APPDATA%\poi`。缺少的目录可自行创建。
 3. 检查 `plugins-extra/node_modules/poi-plugin-task-planner/package.json` 存在，避免多套一层文件夹。若已用其他方式安装，只保留一份。
 4. 启动 poi，在插件设置启用「出击规划」。进入母港后打开游戏任务列表的「全部」并翻完各页，等「任务资料读取不齐全」提示消失。

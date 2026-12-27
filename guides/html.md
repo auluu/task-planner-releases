@@ -4,7 +4,7 @@
 
 ## 第一次使用
 
-1. 下载 [sortie-atlas.zip](https://raw.githubusercontent.com/auluu/task-planner-releases/main/downloads/sortie-atlas.zip)，解压到固定目录。用 Chrome 或 Edge 打开 `sortie-atlas.html`。
+1. 下载 [sortie-atlas.zip](https://github.com/auluu/task-planner-releases/releases/latest/download/sortie-atlas.zip)，解压到固定目录。用 Chrome 或 Edge 打开 `sortie-atlas.html`。
 2. 可以先用示例任务试一遍。要建立自己的记录，点「从空白开始」。
 3. 在「出击规划」里搜编号、任务名或地图，手动标记可接取、已接取等状态。勾选想一起安排的任务，仍需在游戏里实际接取。
 

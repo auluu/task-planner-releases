@@ -1,9 +1,9 @@
 {
-  "manifest_revision": 10,
-  "release_id": 7,
-  "data_version": "2026.12.29.7",
-  "updated_at": "2026-12-28T19:20:50.307Z",
-  "summary": "更新 HTML、poi、Chrome / Edge v0.28.0，更新资料 2026.12.29.7（任务 16 项，海图 20 张）",
+  "manifest_revision": 12,
+  "release_id": 8,
+  "data_version": "2026.12.31.8",
+  "updated_at": "2026-12-31T14:17:18.107Z",
+  "summary": "更新 HTML、poi、Chrome / Edge v0.28.1，更新资料 2026.12.31.8（任务 0 项，海图 1 张）",
   "schema_version": 2,
   "parser_version": "snapshot-2",
   "version_complete": true,
@@ -14,15 +14,15 @@
   },
   "client_releases": {
     "html": {
-      "version": "0.28.0",
+      "version": "0.28.1",
       "available": true
     },
     "poi": {
-      "version": "0.28.0",
+      "version": "0.28.1",
       "available": true
     },
     "chromium": {
-      "version": "0.28.0",
+      "version": "0.28.1",
       "available": true
     }
   },
@@ -36,18 +36,18 @@
   "sources": {
     "quests": "2026/12/24/01",
     "maps": "2026/07/28/02",
-    "branches": "2026-12-25",
+    "branches": "2026-12-31",
     "selector": "2026/08/21/03"
   },
   "files": {
     "public-data.json": {
-      "bytes": 641407,
-      "sha256": "c5d5cff312b5b357c005ce5a8423487d68729f1072de7c22b4be487dfe83714c"
+      "bytes": 641838,
+      "sha256": "5c31d857aec864e2124893d2f796f11b54034c75f45060b738ff2e2f04d41a9f"
     },
     "questRefs.json": {
       "bytes": 6713,
       "sha256": "17dec45a2d3ea8d334d14d97fee1225b92acee67b5c36962552dc39c716213a2"
     }
   },
-  "program_sha256": "f1645de82422b6274992bd1cbad47e2a397c85597175beb0059e6e8a1b064cd5"
+  "program_sha256": "4f619005f737c71ce2fe6df50c0c836c37a816a76fa05be54f1c633027cc3724"
 }

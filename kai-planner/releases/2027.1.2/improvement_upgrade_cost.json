@@ -1,0 +1,3346 @@
+[
+  {
+    "id": "1|293|equipment|28",
+    "equipment_id": 1,
+    "upgrade_id": 293,
+    "item_equipment_id": 28,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "2|63|equipment|2",
+    "equipment_id": 2,
+    "upgrade_id": 63,
+    "item_equipment_id": 2,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "3|122|equipment|121",
+    "equipment_id": 3,
+    "upgrade_id": 122,
+    "item_equipment_id": 121,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "3|553|material|new_gun_material",
+    "equipment_id": 3,
+    "upgrade_id": 553,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "3|553|material|new_model_material",
+    "equipment_id": 3,
+    "upgrade_id": 553,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "3|553|equipment|3",
+    "equipment_id": 3,
+    "upgrade_id": 553,
+    "item_equipment_id": 3,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "4|119|equipment|4",
+    "equipment_id": 4,
+    "upgrade_id": 119,
+    "item_equipment_id": 4,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "5|235|material|new_gun_material",
+    "equipment_id": 5,
+    "upgrade_id": 235,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "5|235|equipment|5",
+    "equipment_id": 5,
+    "upgrade_id": 235,
+    "item_equipment_id": 5,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "6|90|equipment|6",
+    "equipment_id": 6,
+    "upgrade_id": 90,
+    "item_equipment_id": 6,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "7|103|equipment|7",
+    "equipment_id": 7,
+    "upgrade_id": 103,
+    "item_equipment_id": 7,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "8|105|material|new_gun_material",
+    "equipment_id": 8,
+    "upgrade_id": 105,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "8|105|equipment|9",
+    "equipment_id": 8,
+    "upgrade_id": 105,
+    "item_equipment_id": 9,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "9|276|material|new_gun_material",
+    "equipment_id": 9,
+    "upgrade_id": 276,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "9|276|equipment|9",
+    "equipment_id": 9,
+    "upgrade_id": 276,
+    "item_equipment_id": 9,
+    "item_material_key": null,
+    "count": 4
+  },
+  {
+    "id": "10|91|equipment|66",
+    "equipment_id": 10,
+    "upgrade_id": 91,
+    "item_equipment_id": 66,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "11|65|equipment|11",
+    "equipment_id": 11,
+    "upgrade_id": 65,
+    "item_equipment_id": 11,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "12|234|material|new_gun_material",
+    "equipment_id": 12,
+    "upgrade_id": 234,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "12|234|equipment|12",
+    "equipment_id": 12,
+    "upgrade_id": 234,
+    "item_equipment_id": 12,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "13|125|equipment|13",
+    "equipment_id": 13,
+    "upgrade_id": 125,
+    "item_equipment_id": 13,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "14|15|equipment|14",
+    "equipment_id": 14,
+    "upgrade_id": 15,
+    "item_equipment_id": 14,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "15|58|equipment|15",
+    "equipment_id": 15,
+    "upgrade_id": 58,
+    "item_equipment_id": 15,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "16|82|material|new_plane_material",
+    "equipment_id": 16,
+    "upgrade_id": 82,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "16|82|equipment|106",
+    "equipment_id": 16,
+    "upgrade_id": 82,
+    "item_equipment_id": 106,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "16|98|material|skilled_crew",
+    "equipment_id": 16,
+    "upgrade_id": 98,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "16|98|equipment|16",
+    "equipment_id": 16,
+    "upgrade_id": 98,
+    "item_equipment_id": 16,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "17|372|equipment|18",
+    "equipment_id": 17,
+    "upgrade_id": 372,
+    "item_equipment_id": 18,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "18|52|equipment|18",
+    "equipment_id": 18,
+    "upgrade_id": 52,
+    "item_equipment_id": 18,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "19|228|equipment|19",
+    "equipment_id": 19,
+    "upgrade_id": 228,
+    "item_equipment_id": 19,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "20|181|equipment|37",
+    "equipment_id": 20,
+    "upgrade_id": 181,
+    "item_equipment_id": 37,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "21|60|equipment|23",
+    "equipment_id": 21,
+    "upgrade_id": 60,
+    "item_equipment_id": 23,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "22|53|material|new_plane_material",
+    "equipment_id": 22,
+    "upgrade_id": 53,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "22|53|material|skilled_crew",
+    "equipment_id": 22,
+    "upgrade_id": 53,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "22|53|equipment|55",
+    "equipment_id": 22,
+    "upgrade_id": 53,
+    "item_equipment_id": 55,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "23|391|equipment|25",
+    "equipment_id": 23,
+    "upgrade_id": 391,
+    "item_equipment_id": 25,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "24|57|equipment|24",
+    "equipment_id": 24,
+    "upgrade_id": 57,
+    "item_equipment_id": 24,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "25|59|equipment|19",
+    "equipment_id": 25,
+    "upgrade_id": 59,
+    "item_equipment_id": 19,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "25|165|equipment|20",
+    "equipment_id": 25,
+    "upgrade_id": 165,
+    "item_equipment_id": 20,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "25|238|material|kousyo-sigen",
+    "equipment_id": 25,
+    "upgrade_id": 238,
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 3
+  },
+  {
+    "id": "25|238|material|new_plane_material",
+    "equipment_id": 25,
+    "upgrade_id": 238,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "25|238|equipment|102",
+    "equipment_id": 25,
+    "upgrade_id": 238,
+    "item_equipment_id": 102,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "26|79|material|skilled_crew",
+    "equipment_id": 26,
+    "upgrade_id": 79,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "26|79|equipment|26",
+    "equipment_id": 26,
+    "upgrade_id": 79,
+    "item_equipment_id": 26,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "26|80|material|new_plane_material",
+    "equipment_id": 26,
+    "upgrade_id": 80,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "26|80|equipment|26",
+    "equipment_id": 26,
+    "upgrade_id": 80,
+    "item_equipment_id": 26,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "27|106|equipment|30",
+    "equipment_id": 27,
+    "upgrade_id": 106,
+    "item_equipment_id": 30,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "28|88|equipment|28",
+    "equipment_id": 28,
+    "upgrade_id": 88,
+    "item_equipment_id": 28,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "30|89|equipment|30",
+    "equipment_id": 30,
+    "upgrade_id": 89,
+    "item_equipment_id": 30,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "30|410|material|new_model_material",
+    "equipment_id": 30,
+    "upgrade_id": 410,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "30|410|equipment|89",
+    "equipment_id": 30,
+    "upgrade_id": 410,
+    "item_equipment_id": 89,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "31|141|equipment|31",
+    "equipment_id": 31,
+    "upgrade_id": 141,
+    "item_equipment_id": 31,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "34|87|equipment|34",
+    "equipment_id": 34,
+    "upgrade_id": 87,
+    "item_equipment_id": 34,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "35|317|material|new_gun_material",
+    "equipment_id": 35,
+    "upgrade_id": 317,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "35|317|equipment|116",
+    "equipment_id": 35,
+    "upgrade_id": 317,
+    "item_equipment_id": 116,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "36|116|equipment|36",
+    "equipment_id": 36,
+    "upgrade_id": 116,
+    "item_equipment_id": 36,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "37|38|equipment|37",
+    "equipment_id": 37,
+    "upgrade_id": 38,
+    "item_equipment_id": 37,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "39|40|equipment|39",
+    "equipment_id": 39,
+    "upgrade_id": 40,
+    "item_equipment_id": 39,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "40|131|equipment|40",
+    "equipment_id": 40,
+    "upgrade_id": 131,
+    "item_equipment_id": 40,
+    "item_material_key": null,
+    "count": 5
+  },
+  {
+    "id": "41|309|material|ActionReport",
+    "equipment_id": 41,
+    "upgrade_id": 309,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "41|309|material|new_model_material",
+    "equipment_id": 41,
+    "upgrade_id": 309,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "41|309|equipment|41",
+    "equipment_id": 41,
+    "upgrade_id": 309,
+    "item_equipment_id": 41,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "44|45|equipment|44",
+    "equipment_id": 44,
+    "upgrade_id": 45,
+    "item_equipment_id": 44,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "46|47|equipment|46",
+    "equipment_id": 46,
+    "upgrade_id": 47,
+    "item_equipment_id": 46,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "46|149|equipment|47",
+    "equipment_id": 46,
+    "upgrade_id": 149,
+    "item_equipment_id": 47,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "47|438|material|new_model_material",
+    "equipment_id": 47,
+    "upgrade_id": 438,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "47|438|material|sensui-hokyu",
+    "equipment_id": 47,
+    "upgrade_id": 438,
+    "item_equipment_id": null,
+    "item_material_key": "sensui-hokyu",
+    "count": 3
+  },
+  {
+    "id": "47|438|equipment|47",
+    "equipment_id": 47,
+    "upgrade_id": 438,
+    "item_equipment_id": 47,
+    "item_material_key": null,
+    "count": 8
+  },
+  {
+    "id": "49|39|equipment|49",
+    "equipment_id": 49,
+    "upgrade_id": 39,
+    "item_equipment_id": 49,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "50|520|material|new_gun_material",
+    "equipment_id": 50,
+    "upgrade_id": 520,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "50|520|material|new_model_material",
+    "equipment_id": 50,
+    "upgrade_id": 520,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "50|520|equipment|6",
+    "equipment_id": 50,
+    "upgrade_id": 520,
+    "item_equipment_id": 6,
+    "item_material_key": null,
+    "count": 10
+  },
+  {
+    "id": "51|274|material|ActionReport",
+    "equipment_id": 51,
+    "upgrade_id": 274,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "51|274|equipment|40",
+    "equipment_id": 51,
+    "upgrade_id": 274,
+    "item_equipment_id": 40,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "52|466|material|new_plane_material",
+    "equipment_id": 52,
+    "upgrade_id": 466,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "52|466|material|skilled_crew",
+    "equipment_id": 52,
+    "upgrade_id": 466,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "52|466|equipment|52",
+    "equipment_id": 52,
+    "upgrade_id": 466,
+    "item_equipment_id": 52,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "55|271|material|new_plane_material",
+    "equipment_id": 55,
+    "upgrade_id": 271,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "55|271|material|skilled_crew",
+    "equipment_id": 55,
+    "upgrade_id": 271,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "55|271|equipment|22",
+    "equipment_id": 55,
+    "upgrade_id": 271,
+    "item_equipment_id": 22,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "57|320|material|new_model_material",
+    "equipment_id": 57,
+    "upgrade_id": 320,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "57|320|material|new_plane_material",
+    "equipment_id": 57,
+    "upgrade_id": 320,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "57|320|equipment|57",
+    "equipment_id": 57,
+    "upgrade_id": 320,
+    "item_equipment_id": 57,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "60|219|equipment|22",
+    "equipment_id": 60,
+    "upgrade_id": 219,
+    "item_equipment_id": 22,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "63|266|equipment|2",
+    "equipment_id": 63,
+    "upgrade_id": 266,
+    "item_equipment_id": 2,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "63|296|material|kousyo-sigen",
+    "equipment_id": 63,
+    "upgrade_id": 296,
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 8
+  },
+  {
+    "id": "63|296|material|new_model_material",
+    "equipment_id": 63,
+    "upgrade_id": 296,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 4
+  },
+  {
+    "id": "63|296|equipment|3",
+    "equipment_id": 63,
+    "upgrade_id": 296,
+    "item_equipment_id": 3,
+    "item_material_key": null,
+    "count": 8
+  },
+  {
+    "id": "64|559|material|kaigai-skill",
+    "equipment_id": 64,
+    "upgrade_id": 559,
+    "item_equipment_id": null,
+    "item_material_key": "kaigai-skill",
+    "count": 1
+  },
+  {
+    "id": "64|559|material|skilled_crew",
+    "equipment_id": 64,
+    "upgrade_id": 559,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "64|559|equipment|24",
+    "equipment_id": 64,
+    "upgrade_id": 559,
+    "item_equipment_id": 24,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "65|139|equipment|28",
+    "equipment_id": 65,
+    "upgrade_id": 139,
+    "item_equipment_id": 28,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "66|220|equipment|49",
+    "equipment_id": 66,
+    "upgrade_id": 220,
+    "item_equipment_id": 49,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "68|166|equipment|38",
+    "equipment_id": 68,
+    "upgrade_id": 166,
+    "item_equipment_id": 38,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "68|193|equipment|68",
+    "equipment_id": 68,
+    "upgrade_id": 193,
+    "item_equipment_id": 68,
+    "item_material_key": null,
+    "count": 4
+  },
+  {
+    "id": "68|409|equipment|166",
+    "equipment_id": 68,
+    "upgrade_id": 409,
+    "item_equipment_id": 166,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "69|324|material|new_plane_material",
+    "equipment_id": 69,
+    "upgrade_id": 324,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "69|324|equipment|69",
+    "equipment_id": 69,
+    "upgrade_id": 324,
+    "item_equipment_id": 69,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "70|451|material|new_plane_material",
+    "equipment_id": 70,
+    "upgrade_id": 451,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "70|451|equipment|69",
+    "equipment_id": 70,
+    "upgrade_id": 451,
+    "item_equipment_id": 69,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "71|275|equipment|40",
+    "equipment_id": 71,
+    "upgrade_id": 275,
+    "item_equipment_id": 40,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "72|203|equipment|72",
+    "equipment_id": 72,
+    "upgrade_id": 203,
+    "item_equipment_id": 72,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "73|136|equipment|133",
+    "equipment_id": 73,
+    "upgrade_id": 136,
+    "item_equipment_id": 133,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "73|204|equipment|73",
+    "equipment_id": 73,
+    "upgrade_id": 204,
+    "item_equipment_id": 73,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "74|140|equipment|129",
+    "equipment_id": 74,
+    "upgrade_id": 140,
+    "item_equipment_id": 129,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "76|114|equipment|8",
+    "equipment_id": 76,
+    "upgrade_id": 114,
+    "item_equipment_id": 8,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "79|81|material|new_plane_material",
+    "equipment_id": 79,
+    "upgrade_id": 81,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "79|81|material|skilled_crew",
+    "equipment_id": 79,
+    "upgrade_id": 81,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "79|81|equipment|80",
+    "equipment_id": 79,
+    "upgrade_id": 81,
+    "item_equipment_id": 80,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "80|81|material|skilled_crew",
+    "equipment_id": 80,
+    "upgrade_id": 81,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "80|81|equipment|59",
+    "equipment_id": 80,
+    "upgrade_id": 81,
+    "item_equipment_id": 59,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "81|237|material|new_plane_material",
+    "equipment_id": 81,
+    "upgrade_id": 237,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "81|237|material|skilled_crew",
+    "equipment_id": 81,
+    "upgrade_id": 237,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "81|237|equipment|80",
+    "equipment_id": 81,
+    "upgrade_id": 237,
+    "item_equipment_id": 80,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "82|344|material|new_plane_material",
+    "equipment_id": 82,
+    "upgrade_id": 344,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "82|344|equipment|106",
+    "equipment_id": 82,
+    "upgrade_id": 344,
+    "item_equipment_id": 106,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "90|50|equipment|90",
+    "equipment_id": 90,
+    "upgrade_id": 50,
+    "item_equipment_id": 90,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "91|380|material|kousyo-sigen",
+    "equipment_id": 91,
+    "upgrade_id": 380,
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 8
+  },
+  {
+    "id": "91|380|material|new_gun_material",
+    "equipment_id": 91,
+    "upgrade_id": 380,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "91|380|equipment|553",
+    "equipment_id": 91,
+    "upgrade_id": 380,
+    "item_equipment_id": 553,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "92|191|material|new_model_material",
+    "equipment_id": 92,
+    "upgrade_id": 191,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "92|191|equipment|39",
+    "equipment_id": 92,
+    "upgrade_id": 191,
+    "item_equipment_id": 39,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "93|94|material|new_plane_material",
+    "equipment_id": 93,
+    "upgrade_id": 94,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "93|94|material|skilled_crew",
+    "equipment_id": 93,
+    "upgrade_id": 94,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "93|94|equipment|17",
+    "equipment_id": 93,
+    "upgrade_id": 94,
+    "item_equipment_id": 17,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "94|570|material|new_plane_material",
+    "equipment_id": 94,
+    "upgrade_id": 570,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 3
+  },
+  {
+    "id": "94|570|material|skilled_crew",
+    "equipment_id": 94,
+    "upgrade_id": 570,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 3
+  },
+  {
+    "id": "94|570|equipment|466",
+    "equipment_id": 94,
+    "upgrade_id": 570,
+    "item_equipment_id": 466,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "95|383|equipment|457",
+    "equipment_id": 95,
+    "upgrade_id": 383,
+    "item_equipment_id": 457,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "96|182|equipment|37",
+    "equipment_id": 96,
+    "upgrade_id": 182,
+    "item_equipment_id": 37,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "98|345|material|new_plane_material",
+    "equipment_id": 98,
+    "upgrade_id": 345,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "98|345|material|skilled_crew",
+    "equipment_id": 98,
+    "upgrade_id": 345,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "98|345|equipment|344",
+    "equipment_id": 98,
+    "upgrade_id": 345,
+    "item_equipment_id": 344,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "99|100|material|new_plane_material",
+    "equipment_id": 99,
+    "upgrade_id": 100,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 3
+  },
+  {
+    "id": "99|100|material|skilled_crew",
+    "equipment_id": 99,
+    "upgrade_id": 100,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "99|100|equipment|24",
+    "equipment_id": 99,
+    "upgrade_id": 100,
+    "item_equipment_id": 24,
+    "item_material_key": null,
+    "count": 6
+  },
+  {
+    "id": "102|238|material|kousyo-sigen",
+    "equipment_id": 102,
+    "upgrade_id": 238,
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 3
+  },
+  {
+    "id": "102|238|material|new_plane_material",
+    "equipment_id": 102,
+    "upgrade_id": 238,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "102|238|equipment|25",
+    "equipment_id": 102,
+    "upgrade_id": 238,
+    "item_equipment_id": 25,
+    "item_material_key": null,
+    "count": 4
+  },
+  {
+    "id": "103|289|material|new_gun_material",
+    "equipment_id": 103,
+    "upgrade_id": 289,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "103|289|material|new_model_material",
+    "equipment_id": 103,
+    "upgrade_id": 289,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "103|289|equipment|7",
+    "equipment_id": 103,
+    "upgrade_id": 289,
+    "item_equipment_id": 7,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "103|328|material|new_gun_material",
+    "equipment_id": 103,
+    "upgrade_id": 328,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 3
+  },
+  {
+    "id": "103|328|equipment|8",
+    "equipment_id": 103,
+    "upgrade_id": 328,
+    "item_equipment_id": 8,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "104|289|material|new_gun_material",
+    "equipment_id": 104,
+    "upgrade_id": 289,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "104|289|material|new_model_material",
+    "equipment_id": 104,
+    "upgrade_id": 289,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "104|289|equipment|7",
+    "equipment_id": 104,
+    "upgrade_id": 289,
+    "item_equipment_id": 7,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "105|236|material|new_gun_material",
+    "equipment_id": 105,
+    "upgrade_id": 236,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "105|236|equipment|9",
+    "equipment_id": 105,
+    "upgrade_id": 236,
+    "item_equipment_id": 9,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "106|450|material|new_model_material",
+    "equipment_id": 106,
+    "upgrade_id": 450,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "106|450|equipment|106",
+    "equipment_id": 106,
+    "upgrade_id": 450,
+    "item_equipment_id": 106,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "116|365|material|ActionReport",
+    "equipment_id": 116,
+    "upgrade_id": 365,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "116|365|material|new_gun_material",
+    "equipment_id": 116,
+    "upgrade_id": 365,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "116|365|equipment|116",
+    "equipment_id": 116,
+    "upgrade_id": 365,
+    "item_equipment_id": 116,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "117|9|equipment|8",
+    "equipment_id": 117,
+    "upgrade_id": 9,
+    "item_equipment_id": 8,
+    "item_material_key": null,
+    "count": 4
+  },
+  {
+    "id": "119|310|material|new_gun_material",
+    "equipment_id": 119,
+    "upgrade_id": 310,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "119|310|equipment|139",
+    "equipment_id": 119,
+    "upgrade_id": 310,
+    "item_equipment_id": 139,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "120|121|equipment|3",
+    "equipment_id": 120,
+    "upgrade_id": 121,
+    "item_equipment_id": 3,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "121|122|equipment|3",
+    "equipment_id": 121,
+    "upgrade_id": 122,
+    "item_equipment_id": 3,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "121|130|equipment|10",
+    "equipment_id": 121,
+    "upgrade_id": 130,
+    "item_equipment_id": 10,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "122|533|material|new_gun_material",
+    "equipment_id": 122,
+    "upgrade_id": 533,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "122|533|material|new_model_material",
+    "equipment_id": 122,
+    "upgrade_id": 533,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 4
+  },
+  {
+    "id": "122|533|equipment|121",
+    "equipment_id": 122,
+    "upgrade_id": 533,
+    "item_equipment_id": 121,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "125|285|material|MedalL",
+    "equipment_id": 125,
+    "upgrade_id": 285,
+    "item_equipment_id": null,
+    "item_material_key": "MedalL",
+    "count": 2
+  },
+  {
+    "id": "125|285|material|new_model_material",
+    "equipment_id": 125,
+    "upgrade_id": 285,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "125|285|equipment|125",
+    "equipment_id": 125,
+    "upgrade_id": 285,
+    "item_equipment_id": 125,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "128|281|material|ActionReport",
+    "equipment_id": 128,
+    "upgrade_id": 281,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "128|281|material|new_gun_material",
+    "equipment_id": 128,
+    "upgrade_id": 281,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 3
+  },
+  {
+    "id": "128|281|equipment|276",
+    "equipment_id": 128,
+    "upgrade_id": 281,
+    "item_equipment_id": 276,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "133|137|equipment|39",
+    "equipment_id": 133,
+    "upgrade_id": 137,
+    "item_equipment_id": 39,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "139|407|material|new_gun_material",
+    "equipment_id": 139,
+    "upgrade_id": 407,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "139|407|equipment|88",
+    "equipment_id": 139,
+    "upgrade_id": 407,
+    "item_equipment_id": 88,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "142|460|material|MedalL",
+    "equipment_id": 142,
+    "upgrade_id": 460,
+    "item_equipment_id": null,
+    "item_material_key": "MedalL",
+    "count": 3
+  },
+  {
+    "id": "142|460|material|new_model_material",
+    "equipment_id": 142,
+    "upgrade_id": 460,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "142|460|equipment|129",
+    "equipment_id": 142,
+    "upgrade_id": 460,
+    "item_equipment_id": 129,
+    "item_material_key": null,
+    "count": 4
+  },
+  {
+    "id": "145|241|equipment|145",
+    "equipment_id": 145,
+    "upgrade_id": 241,
+    "item_equipment_id": 145,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "147|393|equipment|147",
+    "equipment_id": 147,
+    "upgrade_id": 393,
+    "item_equipment_id": 147,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "151|199|material|NeEngine",
+    "equipment_id": 151,
+    "upgrade_id": 199,
+    "item_equipment_id": null,
+    "item_material_key": "NeEngine",
+    "count": 1
+  },
+  {
+    "id": "158|560|material|kaigai-skill",
+    "equipment_id": 158,
+    "upgrade_id": 560,
+    "item_equipment_id": null,
+    "item_material_key": "kaigai-skill",
+    "count": 1
+  },
+  {
+    "id": "158|560|material|skilled_crew",
+    "equipment_id": 158,
+    "upgrade_id": 560,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "158|560|equipment|205",
+    "equipment_id": 158,
+    "upgrade_id": 560,
+    "item_equipment_id": 205,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "161|183|equipment|31",
+    "equipment_id": 161,
+    "upgrade_id": 183,
+    "item_equipment_id": 31,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "163|164|equipment|25",
+    "equipment_id": 163,
+    "upgrade_id": 164,
+    "item_equipment_id": 25,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "164|215|equipment|164",
+    "equipment_id": 164,
+    "upgrade_id": 215,
+    "item_equipment_id": 164,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "165|217|equipment|26",
+    "equipment_id": 165,
+    "upgrade_id": 217,
+    "item_equipment_id": 26,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "166|167|equipment|37",
+    "equipment_id": 166,
+    "upgrade_id": 167,
+    "item_equipment_id": 37,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "167|525|material|ActionReport",
+    "equipment_id": 167,
+    "upgrade_id": 525,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "167|525|material|new_model_material",
+    "equipment_id": 167,
+    "upgrade_id": 525,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 3
+  },
+  {
+    "id": "167|525|equipment|33",
+    "equipment_id": 167,
+    "upgrade_id": 525,
+    "item_equipment_id": 33,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "168|169|equipment|23",
+    "equipment_id": 168,
+    "upgrade_id": 169,
+    "item_equipment_id": 23,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "169|180|equipment|20",
+    "equipment_id": 169,
+    "upgrade_id": 180,
+    "item_equipment_id": 20,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "176|185|material|new_plane_material",
+    "equipment_id": 176,
+    "upgrade_id": 185,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "176|185|equipment|21",
+    "equipment_id": 176,
+    "upgrade_id": 185,
+    "item_equipment_id": 21,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "180|186|material|new_plane_material",
+    "equipment_id": 180,
+    "upgrade_id": 186,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 2
+  },
+  {
+    "id": "180|186|material|skilled_crew",
+    "equipment_id": 180,
+    "upgrade_id": 186,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "180|186|equipment|169",
+    "equipment_id": 180,
+    "upgrade_id": 186,
+    "item_equipment_id": 169,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "181|21|equipment|181",
+    "equipment_id": 181,
+    "upgrade_id": 21,
+    "item_equipment_id": 181,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "182|152|equipment|181",
+    "equipment_id": 182,
+    "upgrade_id": 152,
+    "item_equipment_id": 181,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "184|316|material|new_plane_material",
+    "equipment_id": 184,
+    "upgrade_id": 316,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "184|316|equipment|23",
+    "equipment_id": 184,
+    "upgrade_id": 316,
+    "item_equipment_id": 23,
+    "item_material_key": null,
+    "count": 4
+  },
+  {
+    "id": "185|177|material|new_plane_material",
+    "equipment_id": 185,
+    "upgrade_id": 177,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "185|177|material|skilled_crew",
+    "equipment_id": 185,
+    "upgrade_id": 177,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 3
+  },
+  {
+    "id": "185|177|equipment|185",
+    "equipment_id": 185,
+    "upgrade_id": 177,
+    "item_equipment_id": 185,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "187|504|material|new_plane_material",
+    "equipment_id": 187,
+    "upgrade_id": 504,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 3
+  },
+  {
+    "id": "187|504|material|skilled_crew",
+    "equipment_id": 187,
+    "upgrade_id": 504,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 3
+  },
+  {
+    "id": "187|504|equipment|180",
+    "equipment_id": 187,
+    "upgrade_id": 504,
+    "item_equipment_id": 180,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "190|192|equipment|49",
+    "equipment_id": 190,
+    "upgrade_id": 192,
+    "item_equipment_id": 49,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "195|419|equipment|198",
+    "equipment_id": 195,
+    "upgrade_id": 419,
+    "item_equipment_id": 198,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "196|256|material|new_plane_material",
+    "equipment_id": 196,
+    "upgrade_id": 256,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "196|256|equipment|197",
+    "equipment_id": 196,
+    "upgrade_id": 256,
+    "item_equipment_id": 197,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "197|198|equipment|38",
+    "equipment_id": 197,
+    "upgrade_id": 198,
+    "item_equipment_id": 38,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "198|205|equipment|21",
+    "equipment_id": 198,
+    "upgrade_id": 205,
+    "item_equipment_id": 21,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "201|202|equipment|55",
+    "equipment_id": 201,
+    "upgrade_id": 202,
+    "item_equipment_id": 55,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "202|263|material|ActionReport",
+    "equipment_id": 202,
+    "upgrade_id": 263,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "202|263|material|skilled_crew",
+    "equipment_id": 202,
+    "upgrade_id": 263,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 4
+  },
+  {
+    "id": "202|263|equipment|202",
+    "equipment_id": 202,
+    "upgrade_id": 263,
+    "item_equipment_id": 202,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "205|206|equipment|55",
+    "equipment_id": 205,
+    "upgrade_id": 206,
+    "item_equipment_id": 55,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "210|211|material|new_model_material",
+    "equipment_id": 210,
+    "upgrade_id": 211,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "210|211|equipment|106",
+    "equipment_id": 210,
+    "upgrade_id": 211,
+    "item_equipment_id": 106,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "221|222|material|new_plane_material",
+    "equipment_id": 221,
+    "upgrade_id": 222,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "221|222|equipment|38",
+    "equipment_id": 221,
+    "upgrade_id": 222,
+    "item_equipment_id": 38,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "226|227|equipment|226",
+    "equipment_id": 226,
+    "upgrade_id": 227,
+    "item_equipment_id": 226,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "229|379|material|kousyo-sigen",
+    "equipment_id": 229,
+    "upgrade_id": 379,
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 7
+  },
+  {
+    "id": "229|379|material|new_gun_material",
+    "equipment_id": 229,
+    "upgrade_id": 379,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "229|379|equipment|553",
+    "equipment_id": 229,
+    "upgrade_id": 379,
+    "item_equipment_id": 553,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "231|232|equipment|7",
+    "equipment_id": 231,
+    "upgrade_id": 232,
+    "item_equipment_id": 7,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "233|473|material|kaigai-skill",
+    "equipment_id": 233,
+    "upgrade_id": 473,
+    "item_equipment_id": null,
+    "item_material_key": "kaigai-skill",
+    "count": 1
+  },
+  {
+    "id": "233|473|material|new_plane_material",
+    "equipment_id": 233,
+    "upgrade_id": 473,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 2
+  },
+  {
+    "id": "233|473|equipment|198",
+    "equipment_id": 233,
+    "upgrade_id": 473,
+    "item_equipment_id": 198,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "234|235|equipment|5",
+    "equipment_id": 234,
+    "upgrade_id": 235,
+    "item_equipment_id": 5,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "234|463|material|new_gun_material",
+    "equipment_id": 234,
+    "upgrade_id": 463,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "234|463|material|new_model_material",
+    "equipment_id": 234,
+    "upgrade_id": 463,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "234|463|equipment|234",
+    "equipment_id": 234,
+    "upgrade_id": 463,
+    "item_equipment_id": 234,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "235|234|equipment|12",
+    "equipment_id": 235,
+    "upgrade_id": 234,
+    "item_equipment_id": 12,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "236|290|material|ActionReport",
+    "equipment_id": 236,
+    "upgrade_id": 290,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "236|290|material|new_gun_material",
+    "equipment_id": 236,
+    "upgrade_id": 290,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 3
+  },
+  {
+    "id": "236|290|equipment|105",
+    "equipment_id": 236,
+    "upgrade_id": 290,
+    "item_equipment_id": 105,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "236|318|material|ActionReport",
+    "equipment_id": 236,
+    "upgrade_id": 318,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "236|318|material|new_gun_material",
+    "equipment_id": 236,
+    "upgrade_id": 318,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 3
+  },
+  {
+    "id": "236|318|equipment|117",
+    "equipment_id": 236,
+    "upgrade_id": 318,
+    "item_equipment_id": 117,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "237|322|material|ActionReport",
+    "equipment_id": 237,
+    "upgrade_id": 322,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "237|322|material|new_plane_material",
+    "equipment_id": 237,
+    "upgrade_id": 322,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 3
+  },
+  {
+    "id": "237|322|equipment|81",
+    "equipment_id": 237,
+    "upgrade_id": 322,
+    "item_equipment_id": 81,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "242|243|material|skilled_crew",
+    "equipment_id": 242,
+    "upgrade_id": 243,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "242|243|equipment|18",
+    "equipment_id": 242,
+    "upgrade_id": 243,
+    "item_equipment_id": 18,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "245|246|material|new_gun_material",
+    "equipment_id": 245,
+    "upgrade_id": 246,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "245|246|equipment|9",
+    "equipment_id": 245,
+    "upgrade_id": 246,
+    "item_equipment_id": 9,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "246|468|material|new_gun_material",
+    "equipment_id": 246,
+    "upgrade_id": 468,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "246|468|material|new_model_material",
+    "equipment_id": 246,
+    "upgrade_id": 468,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "246|468|equipment|246",
+    "equipment_id": 246,
+    "upgrade_id": 468,
+    "item_equipment_id": 246,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "249|423|material|new_plane_material",
+    "equipment_id": 249,
+    "upgrade_id": 423,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "249|423|material|skilled_crew",
+    "equipment_id": 249,
+    "upgrade_id": 423,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "249|423|equipment|242",
+    "equipment_id": 249,
+    "upgrade_id": 423,
+    "item_equipment_id": 242,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "250|251|material|new_plane_material",
+    "equipment_id": 250,
+    "upgrade_id": 251,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "250|251|equipment|181",
+    "equipment_id": 250,
+    "upgrade_id": 251,
+    "item_equipment_id": 181,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "251|252|material|new_plane_material",
+    "equipment_id": 251,
+    "upgrade_id": 252,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "251|252|equipment|249",
+    "equipment_id": 251,
+    "upgrade_id": 252,
+    "item_equipment_id": 249,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "260|261|material|MedalL",
+    "equipment_id": 260,
+    "upgrade_id": 261,
+    "item_equipment_id": null,
+    "item_material_key": "MedalL",
+    "count": 1
+  },
+  {
+    "id": "260|261|material|new_model_material",
+    "equipment_id": 260,
+    "upgrade_id": 261,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "260|261|equipment|27",
+    "equipment_id": 260,
+    "upgrade_id": 261,
+    "item_equipment_id": 27,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "266|267|material|ActionReport",
+    "equipment_id": 266,
+    "upgrade_id": 267,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "266|267|material|new_gun_material",
+    "equipment_id": 266,
+    "upgrade_id": 267,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "266|267|equipment|28",
+    "equipment_id": 266,
+    "upgrade_id": 267,
+    "item_equipment_id": 28,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "266|470|material|new_gun_material",
+    "equipment_id": 266,
+    "upgrade_id": 470,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "266|470|material|new_model_material",
+    "equipment_id": 266,
+    "upgrade_id": 470,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "266|470|equipment|45",
+    "equipment_id": 266,
+    "upgrade_id": 470,
+    "item_equipment_id": 45,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "276|128|material|new_gun_material",
+    "equipment_id": 276,
+    "upgrade_id": 128,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 3
+  },
+  {
+    "id": "276|128|material|new_model_material",
+    "equipment_id": 276,
+    "upgrade_id": 128,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "276|128|equipment|9",
+    "equipment_id": 276,
+    "upgrade_id": 128,
+    "item_equipment_id": 9,
+    "item_material_key": null,
+    "count": 6
+  },
+  {
+    "id": "277|233|material|new_plane_material",
+    "equipment_id": 277,
+    "upgrade_id": 233,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 2
+  },
+  {
+    "id": "277|233|material|skilled_crew",
+    "equipment_id": 277,
+    "upgrade_id": 233,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "277|233|equipment|205",
+    "equipment_id": 277,
+    "upgrade_id": 233,
+    "item_equipment_id": 205,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "278|279|equipment|315",
+    "equipment_id": 278,
+    "upgrade_id": 279,
+    "item_equipment_id": 315,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "284|313|equipment|229",
+    "equipment_id": 284,
+    "upgrade_id": 313,
+    "item_equipment_id": 229,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "289|502|material|new_gun_material",
+    "equipment_id": 289,
+    "upgrade_id": 502,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "289|502|material|new_model_material",
+    "equipment_id": 289,
+    "upgrade_id": 502,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "289|502|equipment|329",
+    "equipment_id": 289,
+    "upgrade_id": 502,
+    "item_equipment_id": 329,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "294|295|material|ActionReport",
+    "equipment_id": 294,
+    "upgrade_id": 295,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "294|295|material|new_gun_material",
+    "equipment_id": 294,
+    "upgrade_id": 295,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "294|295|equipment|121",
+    "equipment_id": 294,
+    "upgrade_id": 295,
+    "item_equipment_id": 121,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "294|455|material|new_gun_material",
+    "equipment_id": 294,
+    "upgrade_id": 455,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "294|455|equipment|294",
+    "equipment_id": 294,
+    "upgrade_id": 455,
+    "item_equipment_id": 294,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "297|294|equipment|2",
+    "equipment_id": 297,
+    "upgrade_id": 294,
+    "item_equipment_id": 2,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "298|299|material|new_gun_material",
+    "equipment_id": 298,
+    "upgrade_id": 299,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "298|299|equipment|298",
+    "equipment_id": 298,
+    "upgrade_id": 299,
+    "item_equipment_id": 298,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "299|300|material|new_gun_material",
+    "equipment_id": 299,
+    "upgrade_id": 300,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "299|300|material|new_model_material",
+    "equipment_id": 299,
+    "upgrade_id": 300,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "299|300|equipment|301",
+    "equipment_id": 299,
+    "upgrade_id": 300,
+    "item_equipment_id": 301,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "304|368|material|new_plane_material",
+    "equipment_id": 304,
+    "upgrade_id": 368,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 2
+  },
+  {
+    "id": "304|368|material|skilled_crew",
+    "equipment_id": 304,
+    "upgrade_id": 368,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "304|368|equipment|370",
+    "equipment_id": 304,
+    "upgrade_id": 368,
+    "item_equipment_id": 370,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "310|518|material|new_gun_material",
+    "equipment_id": 310,
+    "upgrade_id": 518,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "310|518|material|new_model_material",
+    "equipment_id": 310,
+    "upgrade_id": 518,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "310|518|equipment|310",
+    "equipment_id": 310,
+    "upgrade_id": 518,
+    "item_equipment_id": 310,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "313|308|material|MedalL",
+    "equipment_id": 313,
+    "upgrade_id": 308,
+    "item_equipment_id": null,
+    "item_material_key": "MedalL",
+    "count": 2
+  },
+  {
+    "id": "313|308|material|new_model_material",
+    "equipment_id": 313,
+    "upgrade_id": 308,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "313|308|equipment|307",
+    "equipment_id": 313,
+    "upgrade_id": 308,
+    "item_equipment_id": 307,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "314|376|material|MedalL",
+    "equipment_id": 314,
+    "upgrade_id": 376,
+    "item_equipment_id": null,
+    "item_material_key": "MedalL",
+    "count": 2
+  },
+  {
+    "id": "314|376|material|new_model_material",
+    "equipment_id": 314,
+    "upgrade_id": 376,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 3
+  },
+  {
+    "id": "314|376|equipment|314",
+    "equipment_id": 314,
+    "upgrade_id": 376,
+    "item_equipment_id": 314,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "315|456|material|kaigai-skill",
+    "equipment_id": 315,
+    "upgrade_id": 456,
+    "item_equipment_id": null,
+    "item_material_key": "kaigai-skill",
+    "count": 3
+  },
+  {
+    "id": "315|456|material|new_model_material",
+    "equipment_id": 315,
+    "upgrade_id": 456,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "315|456|equipment|315",
+    "equipment_id": 315,
+    "upgrade_id": 456,
+    "item_equipment_id": 315,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "316|189|material|new_plane_material",
+    "equipment_id": 316,
+    "upgrade_id": 189,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 3
+  },
+  {
+    "id": "316|189|material|skilled_crew",
+    "equipment_id": 316,
+    "upgrade_id": 189,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "316|189|equipment|251",
+    "equipment_id": 316,
+    "upgrade_id": 189,
+    "item_equipment_id": 251,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "322|490|material|ActionReport",
+    "equipment_id": 322,
+    "upgrade_id": 490,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "322|490|material|new_plane_material",
+    "equipment_id": 322,
+    "upgrade_id": 490,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 4
+  },
+  {
+    "id": "322|490|equipment|344",
+    "equipment_id": 322,
+    "upgrade_id": 490,
+    "item_equipment_id": 344,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "324|325|material|new_plane_material",
+    "equipment_id": 324,
+    "upgrade_id": 325,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "324|325|equipment|69",
+    "equipment_id": 324,
+    "upgrade_id": 325,
+    "item_equipment_id": 69,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "325|326|material|new_plane_material",
+    "equipment_id": 325,
+    "upgrade_id": 326,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 3
+  },
+  {
+    "id": "325|326|equipment|325",
+    "equipment_id": 325,
+    "upgrade_id": 326,
+    "item_equipment_id": 325,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "326|327|material|new_plane_material",
+    "equipment_id": 326,
+    "upgrade_id": 327,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "326|327|equipment|226",
+    "equipment_id": 326,
+    "upgrade_id": 327,
+    "item_equipment_id": 226,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "328|329|material|new_gun_material",
+    "equipment_id": 328,
+    "upgrade_id": 329,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "328|329|material|new_model_material",
+    "equipment_id": 328,
+    "upgrade_id": 329,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "328|329|equipment|8",
+    "equipment_id": 328,
+    "upgrade_id": 329,
+    "item_equipment_id": 8,
+    "item_material_key": null,
+    "count": 4
+  },
+  {
+    "id": "330|331|material|new_gun_material",
+    "equipment_id": 330,
+    "upgrade_id": 331,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "330|331|equipment|8",
+    "equipment_id": 330,
+    "upgrade_id": 331,
+    "item_equipment_id": 8,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "331|332|material|new_gun_material",
+    "equipment_id": 331,
+    "upgrade_id": 332,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "331|332|material|new_model_material",
+    "equipment_id": 331,
+    "upgrade_id": 332,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "331|332|equipment|8",
+    "equipment_id": 331,
+    "upgrade_id": 332,
+    "item_equipment_id": 8,
+    "item_material_key": null,
+    "count": 4
+  },
+  {
+    "id": "340|341|material|new_gun_material",
+    "equipment_id": 340,
+    "upgrade_id": 341,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "340|341|equipment|5",
+    "equipment_id": 340,
+    "upgrade_id": 341,
+    "item_equipment_id": 5,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "344|373|material|new_plane_material",
+    "equipment_id": 344,
+    "upgrade_id": 373,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 2
+  },
+  {
+    "id": "344|373|material|skilled_crew",
+    "equipment_id": 344,
+    "upgrade_id": 373,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "344|373|equipment|372",
+    "equipment_id": 344,
+    "upgrade_id": 373,
+    "item_equipment_id": 372,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "346|347|material|ActionReport",
+    "equipment_id": 346,
+    "upgrade_id": 347,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "346|347|equipment|346",
+    "equipment_id": 346,
+    "upgrade_id": 347,
+    "item_equipment_id": 346,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "348|349|material|new-funsiki-material",
+    "equipment_id": 348,
+    "upgrade_id": 349,
+    "item_equipment_id": null,
+    "item_material_key": "new-funsiki-material",
+    "count": 2
+  },
+  {
+    "id": "348|349|equipment|348",
+    "equipment_id": 348,
+    "upgrade_id": 349,
+    "item_equipment_id": 348,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "356|357|material|new_gun_material",
+    "equipment_id": 356,
+    "upgrade_id": 357,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "356|357|equipment|356",
+    "equipment_id": 356,
+    "upgrade_id": 357,
+    "item_equipment_id": 356,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "367|370|material|new_plane_material",
+    "equipment_id": 367,
+    "upgrade_id": 370,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "367|370|material|skilled_crew",
+    "equipment_id": 367,
+    "upgrade_id": 370,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "367|370|equipment|61",
+    "equipment_id": 367,
+    "upgrade_id": 370,
+    "item_equipment_id": 61,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "379|572|material|kousyo-sigen",
+    "equipment_id": 379,
+    "upgrade_id": 572,
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 10
+  },
+  {
+    "id": "379|572|material|new_gun_material",
+    "equipment_id": 379,
+    "upgrade_id": 572,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "379|572|equipment|553",
+    "equipment_id": 379,
+    "upgrade_id": 572,
+    "item_equipment_id": 553,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "381|385|material|new_gun_material",
+    "equipment_id": 381,
+    "upgrade_id": 385,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "381|385|equipment|8",
+    "equipment_id": 381,
+    "upgrade_id": 385,
+    "item_equipment_id": 8,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "382|509|material|new_gun_material",
+    "equipment_id": 382,
+    "upgrade_id": 509,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "382|509|equipment|382",
+    "equipment_id": 382,
+    "upgrade_id": 509,
+    "item_equipment_id": 382,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "386|387|material|new_gun_material",
+    "equipment_id": 386,
+    "upgrade_id": 387,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "386|387|material|new_model_material",
+    "equipment_id": 386,
+    "upgrade_id": 387,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "386|387|equipment|386",
+    "equipment_id": 386,
+    "upgrade_id": 387,
+    "item_equipment_id": 386,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "391|392|material|skilled_crew",
+    "equipment_id": 391,
+    "upgrade_id": 392,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "391|392|equipment|97",
+    "equipment_id": 391,
+    "upgrade_id": 392,
+    "item_equipment_id": 97,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "393|394|material|new_gun_material",
+    "equipment_id": 393,
+    "upgrade_id": 394,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "393|394|equipment|147",
+    "equipment_id": 393,
+    "upgrade_id": 394,
+    "item_equipment_id": 147,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "401|405|material|new_model_material",
+    "equipment_id": 401,
+    "upgrade_id": 405,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "401|405|material|new_plane_material",
+    "equipment_id": 401,
+    "upgrade_id": 405,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 4
+  },
+  {
+    "id": "401|405|equipment|169",
+    "equipment_id": 401,
+    "upgrade_id": 405,
+    "item_equipment_id": 169,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "403|404|material|new_plane_material",
+    "equipment_id": 403,
+    "upgrade_id": 404,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 3
+  },
+  {
+    "id": "403|404|material|skilled_crew",
+    "equipment_id": 403,
+    "upgrade_id": 404,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 3
+  },
+  {
+    "id": "403|404|equipment|180",
+    "equipment_id": 403,
+    "upgrade_id": 404,
+    "item_equipment_id": 180,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "414|415|material|new_plane_material",
+    "equipment_id": 414,
+    "upgrade_id": 415,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 2
+  },
+  {
+    "id": "414|415|material|skilled_crew",
+    "equipment_id": 414,
+    "upgrade_id": 415,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "414|415|equipment|171",
+    "equipment_id": 414,
+    "upgrade_id": 415,
+    "item_equipment_id": 171,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "414|539|material|new_plane_material",
+    "equipment_id": 414,
+    "upgrade_id": 539,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "414|539|material|skilled_crew",
+    "equipment_id": 414,
+    "upgrade_id": 539,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 2
+  },
+  {
+    "id": "414|539|equipment|414",
+    "equipment_id": 414,
+    "upgrade_id": 539,
+    "item_equipment_id": 414,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "419|420|material|new_plane_material",
+    "equipment_id": 419,
+    "upgrade_id": 420,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 3
+  },
+  {
+    "id": "419|420|material|skilled_crew",
+    "equipment_id": 419,
+    "upgrade_id": 420,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "419|420|equipment|205",
+    "equipment_id": 419,
+    "upgrade_id": 420,
+    "item_equipment_id": 205,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "420|421|material|new_plane_material",
+    "equipment_id": 420,
+    "upgrade_id": 421,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "420|421|material|skilled_crew",
+    "equipment_id": 420,
+    "upgrade_id": 421,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "420|421|equipment|18",
+    "equipment_id": 420,
+    "upgrade_id": 421,
+    "item_equipment_id": 18,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "424|425|material|new_model_material",
+    "equipment_id": 424,
+    "upgrade_id": 425,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "424|425|material|new_plane_material",
+    "equipment_id": 424,
+    "upgrade_id": 425,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 2
+  },
+  {
+    "id": "424|425|equipment|243",
+    "equipment_id": 424,
+    "upgrade_id": 425,
+    "item_equipment_id": 243,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "426|428|material|new_gun_material",
+    "equipment_id": 426,
+    "upgrade_id": 428,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "426|428|equipment|7",
+    "equipment_id": 426,
+    "upgrade_id": 428,
+    "item_equipment_id": 7,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "427|429|material|new_gun_material",
+    "equipment_id": 427,
+    "upgrade_id": 429,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "427|429|equipment|7",
+    "equipment_id": 427,
+    "upgrade_id": 429,
+    "item_equipment_id": 7,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "431|432|equipment|431",
+    "equipment_id": 431,
+    "upgrade_id": 432,
+    "item_equipment_id": 431,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "440|441|equipment|440",
+    "equipment_id": 440,
+    "upgrade_id": 441,
+    "item_equipment_id": 440,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "442|443|equipment|442",
+    "equipment_id": 442,
+    "upgrade_id": 443,
+    "item_equipment_id": 442,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "445|446|material|new_plane_material",
+    "equipment_id": 445,
+    "upgrade_id": 446,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "445|446|material|skilled_crew",
+    "equipment_id": 445,
+    "upgrade_id": 446,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "445|446|equipment|221",
+    "equipment_id": 445,
+    "upgrade_id": 446,
+    "item_equipment_id": 221,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "446|452|material|new_plane_material",
+    "equipment_id": 446,
+    "upgrade_id": 452,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "446|452|material|skilled_crew",
+    "equipment_id": 446,
+    "upgrade_id": 452,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "446|452|equipment|446",
+    "equipment_id": 446,
+    "upgrade_id": 452,
+    "item_equipment_id": 446,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "452|453|material|new_plane_material",
+    "equipment_id": 452,
+    "upgrade_id": 453,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "452|453|material|skilled_crew",
+    "equipment_id": 452,
+    "upgrade_id": 453,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "452|453|equipment|219",
+    "equipment_id": 452,
+    "upgrade_id": 453,
+    "item_equipment_id": 219,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "470|529|material|ActionReport",
+    "equipment_id": 470,
+    "upgrade_id": 529,
+    "item_equipment_id": null,
+    "item_material_key": "ActionReport",
+    "count": 1
+  },
+  {
+    "id": "470|529|material|new_model_material",
+    "equipment_id": 470,
+    "upgrade_id": 529,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "470|529|equipment|40",
+    "equipment_id": 470,
+    "upgrade_id": 529,
+    "item_equipment_id": 40,
+    "item_material_key": null,
+    "count": 4
+  },
+  {
+    "id": "473|474|material|kaigai-skill",
+    "equipment_id": 473,
+    "upgrade_id": 474,
+    "item_equipment_id": null,
+    "item_material_key": "kaigai-skill",
+    "count": 1
+  },
+  {
+    "id": "473|474|material|new_plane_material",
+    "equipment_id": 473,
+    "upgrade_id": 474,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 2
+  },
+  {
+    "id": "473|474|equipment|420",
+    "equipment_id": 473,
+    "upgrade_id": 474,
+    "item_equipment_id": 420,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "486|487|material|new_plane_material",
+    "equipment_id": 486,
+    "upgrade_id": 487,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "486|487|material|skilled_crew",
+    "equipment_id": 486,
+    "upgrade_id": 487,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "486|487|equipment|60",
+    "equipment_id": 486,
+    "upgrade_id": 487,
+    "item_equipment_id": 60,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "511|512|equipment|511",
+    "equipment_id": 511,
+    "upgrade_id": 512,
+    "item_equipment_id": 511,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "522|523|material|MedalL",
+    "equipment_id": 522,
+    "upgrade_id": 523,
+    "item_equipment_id": null,
+    "item_material_key": "MedalL",
+    "count": 1
+  },
+  {
+    "id": "522|523|material|skilled_crew",
+    "equipment_id": 522,
+    "upgrade_id": 523,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "522|523|equipment|25",
+    "equipment_id": 522,
+    "upgrade_id": 523,
+    "item_equipment_id": 25,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "534|535|material|new_gun_material",
+    "equipment_id": 534,
+    "upgrade_id": 535,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "534|535|material|new_model_material",
+    "equipment_id": 534,
+    "upgrade_id": 535,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1
+  },
+  {
+    "id": "534|535|equipment|534",
+    "equipment_id": 534,
+    "upgrade_id": 535,
+    "item_equipment_id": 534,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "536|537|material|new_gun_material",
+    "equipment_id": 536,
+    "upgrade_id": 537,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 2
+  },
+  {
+    "id": "536|537|material|new_model_material",
+    "equipment_id": 536,
+    "upgrade_id": 537,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 2
+  },
+  {
+    "id": "536|537|equipment|536",
+    "equipment_id": 536,
+    "upgrade_id": 537,
+    "item_equipment_id": 536,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "541|544|equipment|195",
+    "equipment_id": 541,
+    "upgrade_id": 544,
+    "item_equipment_id": 195,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "550|551|material|new_plane_material",
+    "equipment_id": 550,
+    "upgrade_id": 551,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "550|551|equipment|24",
+    "equipment_id": 550,
+    "upgrade_id": 551,
+    "item_equipment_id": 24,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "551|552|material|new_plane_material",
+    "equipment_id": 551,
+    "upgrade_id": 552,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "551|552|material|skilled_crew",
+    "equipment_id": 551,
+    "upgrade_id": 552,
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1
+  },
+  {
+    "id": "551|552|equipment|324",
+    "equipment_id": 551,
+    "upgrade_id": 552,
+    "item_equipment_id": 324,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "553|533|material|new_gun_material",
+    "equipment_id": 553,
+    "upgrade_id": 533,
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1
+  },
+  {
+    "id": "553|533|material|new_model_material",
+    "equipment_id": 553,
+    "upgrade_id": 533,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 3
+  },
+  {
+    "id": "553|533|equipment|121",
+    "equipment_id": 553,
+    "upgrade_id": 533,
+    "item_equipment_id": 121,
+    "item_material_key": null,
+    "count": 3
+  },
+  {
+    "id": "573|574|material|kousyo-sigen",
+    "equipment_id": 573,
+    "upgrade_id": 574,
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 13
+  },
+  {
+    "id": "573|574|equipment|278",
+    "equipment_id": 573,
+    "upgrade_id": 574,
+    "item_equipment_id": 278,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
+    "id": "585|586|equipment|23",
+    "equipment_id": 585,
+    "upgrade_id": 586,
+    "item_equipment_id": 23,
+    "item_material_key": null,
+    "count": 2
+  }
+]

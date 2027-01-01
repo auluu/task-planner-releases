@@ -1,0 +1,3572 @@
+[
+  {
+    "id": "1|293|1>293",
+    "from_equipment_id": 1,
+    "to_equipment_id": 293,
+    "equipment_path": [
+      1,
+      293
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "2|63|2>63",
+    "from_equipment_id": 2,
+    "to_equipment_id": 63,
+    "equipment_path": [
+      2,
+      63
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "2|266|2>63>266",
+    "from_equipment_id": 2,
+    "to_equipment_id": 266,
+    "equipment_path": [
+      2,
+      63,
+      266
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "2|267|2>63>266>267",
+    "from_equipment_id": 2,
+    "to_equipment_id": 267,
+    "equipment_path": [
+      2,
+      63,
+      266,
+      267
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "2|296|2>63>296",
+    "from_equipment_id": 2,
+    "to_equipment_id": 296,
+    "equipment_path": [
+      2,
+      63,
+      296
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "2|470|2>63>266>470",
+    "from_equipment_id": 2,
+    "to_equipment_id": 470,
+    "equipment_path": [
+      2,
+      63,
+      266,
+      470
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "2|529|2>63>266>470>529",
+    "from_equipment_id": 2,
+    "to_equipment_id": 529,
+    "equipment_path": [
+      2,
+      63,
+      266,
+      470,
+      529
+    ],
+    "step_count": 4
+  },
+  {
+    "id": "3|122|3>122",
+    "from_equipment_id": 3,
+    "to_equipment_id": 122,
+    "equipment_path": [
+      3,
+      122
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "3|533|3>122>533",
+    "from_equipment_id": 3,
+    "to_equipment_id": 533,
+    "equipment_path": [
+      3,
+      122,
+      533
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "3|533|3>553>533",
+    "from_equipment_id": 3,
+    "to_equipment_id": 533,
+    "equipment_path": [
+      3,
+      553,
+      533
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "3|553|3>553",
+    "from_equipment_id": 3,
+    "to_equipment_id": 553,
+    "equipment_path": [
+      3,
+      553
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "4|119|4>119",
+    "from_equipment_id": 4,
+    "to_equipment_id": 119,
+    "equipment_path": [
+      4,
+      119
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "4|310|4>119>310",
+    "from_equipment_id": 4,
+    "to_equipment_id": 310,
+    "equipment_path": [
+      4,
+      119,
+      310
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "4|518|4>119>310>518",
+    "from_equipment_id": 4,
+    "to_equipment_id": 518,
+    "equipment_path": [
+      4,
+      119,
+      310,
+      518
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "5|234|5>235>234",
+    "from_equipment_id": 5,
+    "to_equipment_id": 234,
+    "equipment_path": [
+      5,
+      235,
+      234
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "5|235|5>235",
+    "from_equipment_id": 5,
+    "to_equipment_id": 235,
+    "equipment_path": [
+      5,
+      235
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "5|463|5>235>234>463",
+    "from_equipment_id": 5,
+    "to_equipment_id": 463,
+    "equipment_path": [
+      5,
+      235,
+      234,
+      463
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "6|50|6>90>50",
+    "from_equipment_id": 6,
+    "to_equipment_id": 50,
+    "equipment_path": [
+      6,
+      90,
+      50
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "6|90|6>90",
+    "from_equipment_id": 6,
+    "to_equipment_id": 90,
+    "equipment_path": [
+      6,
+      90
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "6|520|6>90>50>520",
+    "from_equipment_id": 6,
+    "to_equipment_id": 520,
+    "equipment_path": [
+      6,
+      90,
+      50,
+      520
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "7|103|7>103",
+    "from_equipment_id": 7,
+    "to_equipment_id": 103,
+    "equipment_path": [
+      7,
+      103
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "7|289|7>103>289",
+    "from_equipment_id": 7,
+    "to_equipment_id": 289,
+    "equipment_path": [
+      7,
+      103,
+      289
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "7|328|7>103>328",
+    "from_equipment_id": 7,
+    "to_equipment_id": 328,
+    "equipment_path": [
+      7,
+      103,
+      328
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "7|329|7>103>328>329",
+    "from_equipment_id": 7,
+    "to_equipment_id": 329,
+    "equipment_path": [
+      7,
+      103,
+      328,
+      329
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "7|502|7>103>289>502",
+    "from_equipment_id": 7,
+    "to_equipment_id": 502,
+    "equipment_path": [
+      7,
+      103,
+      289,
+      502
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "8|105|8>105",
+    "from_equipment_id": 8,
+    "to_equipment_id": 105,
+    "equipment_path": [
+      8,
+      105
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "8|236|8>105>236",
+    "from_equipment_id": 8,
+    "to_equipment_id": 236,
+    "equipment_path": [
+      8,
+      105,
+      236
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "8|290|8>105>236>290",
+    "from_equipment_id": 8,
+    "to_equipment_id": 290,
+    "equipment_path": [
+      8,
+      105,
+      236,
+      290
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "8|318|8>105>236>318",
+    "from_equipment_id": 8,
+    "to_equipment_id": 318,
+    "equipment_path": [
+      8,
+      105,
+      236,
+      318
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "9|128|9>276>128",
+    "from_equipment_id": 9,
+    "to_equipment_id": 128,
+    "equipment_path": [
+      9,
+      276,
+      128
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "9|276|9>276",
+    "from_equipment_id": 9,
+    "to_equipment_id": 276,
+    "equipment_path": [
+      9,
+      276
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "9|281|9>276>128>281",
+    "from_equipment_id": 9,
+    "to_equipment_id": 281,
+    "equipment_path": [
+      9,
+      276,
+      128,
+      281
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "10|91|10>91",
+    "from_equipment_id": 10,
+    "to_equipment_id": 91,
+    "equipment_path": [
+      10,
+      91
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "10|380|10>91>380",
+    "from_equipment_id": 10,
+    "to_equipment_id": 380,
+    "equipment_path": [
+      10,
+      91,
+      380
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "11|65|11>65",
+    "from_equipment_id": 11,
+    "to_equipment_id": 65,
+    "equipment_path": [
+      11,
+      65
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "11|139|11>65>139",
+    "from_equipment_id": 11,
+    "to_equipment_id": 139,
+    "equipment_path": [
+      11,
+      65,
+      139
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "11|407|11>65>139>407",
+    "from_equipment_id": 11,
+    "to_equipment_id": 407,
+    "equipment_path": [
+      11,
+      65,
+      139,
+      407
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "12|234|12>234",
+    "from_equipment_id": 12,
+    "to_equipment_id": 234,
+    "equipment_path": [
+      12,
+      234
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "12|235|12>234>235",
+    "from_equipment_id": 12,
+    "to_equipment_id": 235,
+    "equipment_path": [
+      12,
+      234,
+      235
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "12|463|12>234>463",
+    "from_equipment_id": 12,
+    "to_equipment_id": 463,
+    "equipment_path": [
+      12,
+      234,
+      463
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "13|125|13>125",
+    "from_equipment_id": 13,
+    "to_equipment_id": 125,
+    "equipment_path": [
+      13,
+      125
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "13|285|13>125>285",
+    "from_equipment_id": 13,
+    "to_equipment_id": 285,
+    "equipment_path": [
+      13,
+      125,
+      285
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "14|15|14>15",
+    "from_equipment_id": 14,
+    "to_equipment_id": 15,
+    "equipment_path": [
+      14,
+      15
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "14|58|14>15>58",
+    "from_equipment_id": 14,
+    "to_equipment_id": 58,
+    "equipment_path": [
+      14,
+      15,
+      58
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "15|58|15>58",
+    "from_equipment_id": 15,
+    "to_equipment_id": 58,
+    "equipment_path": [
+      15,
+      58
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "16|82|16>82",
+    "from_equipment_id": 16,
+    "to_equipment_id": 82,
+    "equipment_path": [
+      16,
+      82
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "16|98|16>98",
+    "from_equipment_id": 16,
+    "to_equipment_id": 98,
+    "equipment_path": [
+      16,
+      98
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "16|344|16>82>344",
+    "from_equipment_id": 16,
+    "to_equipment_id": 344,
+    "equipment_path": [
+      16,
+      82,
+      344
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "16|345|16>98>345",
+    "from_equipment_id": 16,
+    "to_equipment_id": 345,
+    "equipment_path": [
+      16,
+      98,
+      345
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "16|373|16>82>344>373",
+    "from_equipment_id": 16,
+    "to_equipment_id": 373,
+    "equipment_path": [
+      16,
+      82,
+      344,
+      373
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "17|372|17>372",
+    "from_equipment_id": 17,
+    "to_equipment_id": 372,
+    "equipment_path": [
+      17,
+      372
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "18|52|18>52",
+    "from_equipment_id": 18,
+    "to_equipment_id": 52,
+    "equipment_path": [
+      18,
+      52
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "18|466|18>52>466",
+    "from_equipment_id": 18,
+    "to_equipment_id": 466,
+    "equipment_path": [
+      18,
+      52,
+      466
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "19|228|19>228",
+    "from_equipment_id": 19,
+    "to_equipment_id": 228,
+    "equipment_path": [
+      19,
+      228
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "20|21|20>181>21",
+    "from_equipment_id": 20,
+    "to_equipment_id": 21,
+    "equipment_path": [
+      20,
+      181,
+      21
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "20|60|20>181>21>60",
+    "from_equipment_id": 20,
+    "to_equipment_id": 60,
+    "equipment_path": [
+      20,
+      181,
+      21,
+      60
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "20|181|20>181",
+    "from_equipment_id": 20,
+    "to_equipment_id": 181,
+    "equipment_path": [
+      20,
+      181
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "20|219|20>181>21>60>219",
+    "from_equipment_id": 20,
+    "to_equipment_id": 219,
+    "equipment_path": [
+      20,
+      181,
+      21,
+      60,
+      219
+    ],
+    "step_count": 4
+  },
+  {
+    "id": "21|60|21>60",
+    "from_equipment_id": 21,
+    "to_equipment_id": 60,
+    "equipment_path": [
+      21,
+      60
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "21|219|21>60>219",
+    "from_equipment_id": 21,
+    "to_equipment_id": 219,
+    "equipment_path": [
+      21,
+      60,
+      219
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "22|53|22>53",
+    "from_equipment_id": 22,
+    "to_equipment_id": 53,
+    "equipment_path": [
+      22,
+      53
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "23|391|23>391",
+    "from_equipment_id": 23,
+    "to_equipment_id": 391,
+    "equipment_path": [
+      23,
+      391
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "23|392|23>391>392",
+    "from_equipment_id": 23,
+    "to_equipment_id": 392,
+    "equipment_path": [
+      23,
+      391,
+      392
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "24|57|24>57",
+    "from_equipment_id": 24,
+    "to_equipment_id": 57,
+    "equipment_path": [
+      24,
+      57
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "24|320|24>57>320",
+    "from_equipment_id": 24,
+    "to_equipment_id": 320,
+    "equipment_path": [
+      24,
+      57,
+      320
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "25|59|25>59",
+    "from_equipment_id": 25,
+    "to_equipment_id": 59,
+    "equipment_path": [
+      25,
+      59
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "25|165|25>165",
+    "from_equipment_id": 25,
+    "to_equipment_id": 165,
+    "equipment_path": [
+      25,
+      165
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "25|217|25>165>217",
+    "from_equipment_id": 25,
+    "to_equipment_id": 217,
+    "equipment_path": [
+      25,
+      165,
+      217
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "25|238|25>238",
+    "from_equipment_id": 25,
+    "to_equipment_id": 238,
+    "equipment_path": [
+      25,
+      238
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "26|79|26>79",
+    "from_equipment_id": 26,
+    "to_equipment_id": 79,
+    "equipment_path": [
+      26,
+      79
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "26|80|26>80",
+    "from_equipment_id": 26,
+    "to_equipment_id": 80,
+    "equipment_path": [
+      26,
+      80
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "26|81|26>79>81",
+    "from_equipment_id": 26,
+    "to_equipment_id": 81,
+    "equipment_path": [
+      26,
+      79,
+      81
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "26|81|26>80>81",
+    "from_equipment_id": 26,
+    "to_equipment_id": 81,
+    "equipment_path": [
+      26,
+      80,
+      81
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "26|237|26>79>81>237",
+    "from_equipment_id": 26,
+    "to_equipment_id": 237,
+    "equipment_path": [
+      26,
+      79,
+      81,
+      237
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "26|237|26>80>81>237",
+    "from_equipment_id": 26,
+    "to_equipment_id": 237,
+    "equipment_path": [
+      26,
+      80,
+      81,
+      237
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "26|322|26>79>81>237>322",
+    "from_equipment_id": 26,
+    "to_equipment_id": 322,
+    "equipment_path": [
+      26,
+      79,
+      81,
+      237,
+      322
+    ],
+    "step_count": 4
+  },
+  {
+    "id": "26|322|26>80>81>237>322",
+    "from_equipment_id": 26,
+    "to_equipment_id": 322,
+    "equipment_path": [
+      26,
+      80,
+      81,
+      237,
+      322
+    ],
+    "step_count": 4
+  },
+  {
+    "id": "26|490|26>79>81>237>322>490",
+    "from_equipment_id": 26,
+    "to_equipment_id": 490,
+    "equipment_path": [
+      26,
+      79,
+      81,
+      237,
+      322,
+      490
+    ],
+    "step_count": 5
+  },
+  {
+    "id": "26|490|26>80>81>237>322>490",
+    "from_equipment_id": 26,
+    "to_equipment_id": 490,
+    "equipment_path": [
+      26,
+      80,
+      81,
+      237,
+      322,
+      490
+    ],
+    "step_count": 5
+  },
+  {
+    "id": "27|106|27>106",
+    "from_equipment_id": 27,
+    "to_equipment_id": 106,
+    "equipment_path": [
+      27,
+      106
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "27|450|27>106>450",
+    "from_equipment_id": 27,
+    "to_equipment_id": 450,
+    "equipment_path": [
+      27,
+      106,
+      450
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "28|88|28>88",
+    "from_equipment_id": 28,
+    "to_equipment_id": 88,
+    "equipment_path": [
+      28,
+      88
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "30|89|30>89",
+    "from_equipment_id": 30,
+    "to_equipment_id": 89,
+    "equipment_path": [
+      30,
+      89
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "30|410|30>410",
+    "from_equipment_id": 30,
+    "to_equipment_id": 410,
+    "equipment_path": [
+      30,
+      410
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "31|141|31>141",
+    "from_equipment_id": 31,
+    "to_equipment_id": 141,
+    "equipment_path": [
+      31,
+      141
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "34|87|34>87",
+    "from_equipment_id": 34,
+    "to_equipment_id": 87,
+    "equipment_path": [
+      34,
+      87
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "35|317|35>317",
+    "from_equipment_id": 35,
+    "to_equipment_id": 317,
+    "equipment_path": [
+      35,
+      317
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "36|116|36>116",
+    "from_equipment_id": 36,
+    "to_equipment_id": 116,
+    "equipment_path": [
+      36,
+      116
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "36|365|36>116>365",
+    "from_equipment_id": 36,
+    "to_equipment_id": 365,
+    "equipment_path": [
+      36,
+      116,
+      365
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "37|38|37>38",
+    "from_equipment_id": 37,
+    "to_equipment_id": 38,
+    "equipment_path": [
+      37,
+      38
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "39|40|39>40",
+    "from_equipment_id": 39,
+    "to_equipment_id": 40,
+    "equipment_path": [
+      39,
+      40
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "39|131|39>40>131",
+    "from_equipment_id": 39,
+    "to_equipment_id": 131,
+    "equipment_path": [
+      39,
+      40,
+      131
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "40|131|40>131",
+    "from_equipment_id": 40,
+    "to_equipment_id": 131,
+    "equipment_path": [
+      40,
+      131
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "41|309|41>309",
+    "from_equipment_id": 41,
+    "to_equipment_id": 309,
+    "equipment_path": [
+      41,
+      309
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "44|45|44>45",
+    "from_equipment_id": 44,
+    "to_equipment_id": 45,
+    "equipment_path": [
+      44,
+      45
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "46|47|46>47",
+    "from_equipment_id": 46,
+    "to_equipment_id": 47,
+    "equipment_path": [
+      46,
+      47
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "46|149|46>149",
+    "from_equipment_id": 46,
+    "to_equipment_id": 149,
+    "equipment_path": [
+      46,
+      149
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "46|438|46>47>438",
+    "from_equipment_id": 46,
+    "to_equipment_id": 438,
+    "equipment_path": [
+      46,
+      47,
+      438
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "47|438|47>438",
+    "from_equipment_id": 47,
+    "to_equipment_id": 438,
+    "equipment_path": [
+      47,
+      438
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "49|39|49>39",
+    "from_equipment_id": 49,
+    "to_equipment_id": 39,
+    "equipment_path": [
+      49,
+      39
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "49|40|49>39>40",
+    "from_equipment_id": 49,
+    "to_equipment_id": 40,
+    "equipment_path": [
+      49,
+      39,
+      40
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "49|131|49>39>40>131",
+    "from_equipment_id": 49,
+    "to_equipment_id": 131,
+    "equipment_path": [
+      49,
+      39,
+      40,
+      131
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "50|520|50>520",
+    "from_equipment_id": 50,
+    "to_equipment_id": 520,
+    "equipment_path": [
+      50,
+      520
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "51|274|51>274",
+    "from_equipment_id": 51,
+    "to_equipment_id": 274,
+    "equipment_path": [
+      51,
+      274
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "52|466|52>466",
+    "from_equipment_id": 52,
+    "to_equipment_id": 466,
+    "equipment_path": [
+      52,
+      466
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "55|271|55>271",
+    "from_equipment_id": 55,
+    "to_equipment_id": 271,
+    "equipment_path": [
+      55,
+      271
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "57|320|57>320",
+    "from_equipment_id": 57,
+    "to_equipment_id": 320,
+    "equipment_path": [
+      57,
+      320
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "60|219|60>219",
+    "from_equipment_id": 60,
+    "to_equipment_id": 219,
+    "equipment_path": [
+      60,
+      219
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "63|266|63>266",
+    "from_equipment_id": 63,
+    "to_equipment_id": 266,
+    "equipment_path": [
+      63,
+      266
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "63|267|63>266>267",
+    "from_equipment_id": 63,
+    "to_equipment_id": 267,
+    "equipment_path": [
+      63,
+      266,
+      267
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "63|296|63>296",
+    "from_equipment_id": 63,
+    "to_equipment_id": 296,
+    "equipment_path": [
+      63,
+      296
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "63|470|63>266>470",
+    "from_equipment_id": 63,
+    "to_equipment_id": 470,
+    "equipment_path": [
+      63,
+      266,
+      470
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "63|529|63>266>470>529",
+    "from_equipment_id": 63,
+    "to_equipment_id": 529,
+    "equipment_path": [
+      63,
+      266,
+      470,
+      529
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "64|559|64>559",
+    "from_equipment_id": 64,
+    "to_equipment_id": 559,
+    "equipment_path": [
+      64,
+      559
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "65|139|65>139",
+    "from_equipment_id": 65,
+    "to_equipment_id": 139,
+    "equipment_path": [
+      65,
+      139
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "65|407|65>139>407",
+    "from_equipment_id": 65,
+    "to_equipment_id": 407,
+    "equipment_path": [
+      65,
+      139,
+      407
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "66|220|66>220",
+    "from_equipment_id": 66,
+    "to_equipment_id": 220,
+    "equipment_path": [
+      66,
+      220
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "68|166|68>166",
+    "from_equipment_id": 68,
+    "to_equipment_id": 166,
+    "equipment_path": [
+      68,
+      166
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "68|167|68>166>167",
+    "from_equipment_id": 68,
+    "to_equipment_id": 167,
+    "equipment_path": [
+      68,
+      166,
+      167
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "68|193|68>193",
+    "from_equipment_id": 68,
+    "to_equipment_id": 193,
+    "equipment_path": [
+      68,
+      193
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "68|409|68>409",
+    "from_equipment_id": 68,
+    "to_equipment_id": 409,
+    "equipment_path": [
+      68,
+      409
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "68|525|68>166>167>525",
+    "from_equipment_id": 68,
+    "to_equipment_id": 525,
+    "equipment_path": [
+      68,
+      166,
+      167,
+      525
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "69|324|69>324",
+    "from_equipment_id": 69,
+    "to_equipment_id": 324,
+    "equipment_path": [
+      69,
+      324
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "69|325|69>324>325",
+    "from_equipment_id": 69,
+    "to_equipment_id": 325,
+    "equipment_path": [
+      69,
+      324,
+      325
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "69|326|69>324>325>326",
+    "from_equipment_id": 69,
+    "to_equipment_id": 326,
+    "equipment_path": [
+      69,
+      324,
+      325,
+      326
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "69|327|69>324>325>326>327",
+    "from_equipment_id": 69,
+    "to_equipment_id": 327,
+    "equipment_path": [
+      69,
+      324,
+      325,
+      326,
+      327
+    ],
+    "step_count": 4
+  },
+  {
+    "id": "70|451|70>451",
+    "from_equipment_id": 70,
+    "to_equipment_id": 451,
+    "equipment_path": [
+      70,
+      451
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "71|275|71>275",
+    "from_equipment_id": 71,
+    "to_equipment_id": 275,
+    "equipment_path": [
+      71,
+      275
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "72|203|72>203",
+    "from_equipment_id": 72,
+    "to_equipment_id": 203,
+    "equipment_path": [
+      72,
+      203
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "73|136|73>136",
+    "from_equipment_id": 73,
+    "to_equipment_id": 136,
+    "equipment_path": [
+      73,
+      136
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "73|204|73>204",
+    "from_equipment_id": 73,
+    "to_equipment_id": 204,
+    "equipment_path": [
+      73,
+      204
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "74|140|74>140",
+    "from_equipment_id": 74,
+    "to_equipment_id": 140,
+    "equipment_path": [
+      74,
+      140
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "76|114|76>114",
+    "from_equipment_id": 76,
+    "to_equipment_id": 114,
+    "equipment_path": [
+      76,
+      114
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "79|81|79>81",
+    "from_equipment_id": 79,
+    "to_equipment_id": 81,
+    "equipment_path": [
+      79,
+      81
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "79|237|79>81>237",
+    "from_equipment_id": 79,
+    "to_equipment_id": 237,
+    "equipment_path": [
+      79,
+      81,
+      237
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "79|322|79>81>237>322",
+    "from_equipment_id": 79,
+    "to_equipment_id": 322,
+    "equipment_path": [
+      79,
+      81,
+      237,
+      322
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "79|490|79>81>237>322>490",
+    "from_equipment_id": 79,
+    "to_equipment_id": 490,
+    "equipment_path": [
+      79,
+      81,
+      237,
+      322,
+      490
+    ],
+    "step_count": 4
+  },
+  {
+    "id": "80|81|80>81",
+    "from_equipment_id": 80,
+    "to_equipment_id": 81,
+    "equipment_path": [
+      80,
+      81
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "80|237|80>81>237",
+    "from_equipment_id": 80,
+    "to_equipment_id": 237,
+    "equipment_path": [
+      80,
+      81,
+      237
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "80|322|80>81>237>322",
+    "from_equipment_id": 80,
+    "to_equipment_id": 322,
+    "equipment_path": [
+      80,
+      81,
+      237,
+      322
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "80|490|80>81>237>322>490",
+    "from_equipment_id": 80,
+    "to_equipment_id": 490,
+    "equipment_path": [
+      80,
+      81,
+      237,
+      322,
+      490
+    ],
+    "step_count": 4
+  },
+  {
+    "id": "81|237|81>237",
+    "from_equipment_id": 81,
+    "to_equipment_id": 237,
+    "equipment_path": [
+      81,
+      237
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "81|322|81>237>322",
+    "from_equipment_id": 81,
+    "to_equipment_id": 322,
+    "equipment_path": [
+      81,
+      237,
+      322
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "81|490|81>237>322>490",
+    "from_equipment_id": 81,
+    "to_equipment_id": 490,
+    "equipment_path": [
+      81,
+      237,
+      322,
+      490
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "82|344|82>344",
+    "from_equipment_id": 82,
+    "to_equipment_id": 344,
+    "equipment_path": [
+      82,
+      344
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "82|373|82>344>373",
+    "from_equipment_id": 82,
+    "to_equipment_id": 373,
+    "equipment_path": [
+      82,
+      344,
+      373
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "90|50|90>50",
+    "from_equipment_id": 90,
+    "to_equipment_id": 50,
+    "equipment_path": [
+      90,
+      50
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "90|520|90>50>520",
+    "from_equipment_id": 90,
+    "to_equipment_id": 520,
+    "equipment_path": [
+      90,
+      50,
+      520
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "91|380|91>380",
+    "from_equipment_id": 91,
+    "to_equipment_id": 380,
+    "equipment_path": [
+      91,
+      380
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "92|191|92>191",
+    "from_equipment_id": 92,
+    "to_equipment_id": 191,
+    "equipment_path": [
+      92,
+      191
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "93|94|93>94",
+    "from_equipment_id": 93,
+    "to_equipment_id": 94,
+    "equipment_path": [
+      93,
+      94
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "93|570|93>94>570",
+    "from_equipment_id": 93,
+    "to_equipment_id": 570,
+    "equipment_path": [
+      93,
+      94,
+      570
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "94|570|94>570",
+    "from_equipment_id": 94,
+    "to_equipment_id": 570,
+    "equipment_path": [
+      94,
+      570
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "95|383|95>383",
+    "from_equipment_id": 95,
+    "to_equipment_id": 383,
+    "equipment_path": [
+      95,
+      383
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "96|152|96>182>152",
+    "from_equipment_id": 96,
+    "to_equipment_id": 152,
+    "equipment_path": [
+      96,
+      182,
+      152
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "96|182|96>182",
+    "from_equipment_id": 96,
+    "to_equipment_id": 182,
+    "equipment_path": [
+      96,
+      182
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "98|345|98>345",
+    "from_equipment_id": 98,
+    "to_equipment_id": 345,
+    "equipment_path": [
+      98,
+      345
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "99|100|99>100",
+    "from_equipment_id": 99,
+    "to_equipment_id": 100,
+    "equipment_path": [
+      99,
+      100
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "102|238|102>238",
+    "from_equipment_id": 102,
+    "to_equipment_id": 238,
+    "equipment_path": [
+      102,
+      238
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "103|289|103>289",
+    "from_equipment_id": 103,
+    "to_equipment_id": 289,
+    "equipment_path": [
+      103,
+      289
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "103|328|103>328",
+    "from_equipment_id": 103,
+    "to_equipment_id": 328,
+    "equipment_path": [
+      103,
+      328
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "103|329|103>328>329",
+    "from_equipment_id": 103,
+    "to_equipment_id": 329,
+    "equipment_path": [
+      103,
+      328,
+      329
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "103|502|103>289>502",
+    "from_equipment_id": 103,
+    "to_equipment_id": 502,
+    "equipment_path": [
+      103,
+      289,
+      502
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "104|289|104>289",
+    "from_equipment_id": 104,
+    "to_equipment_id": 289,
+    "equipment_path": [
+      104,
+      289
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "104|502|104>289>502",
+    "from_equipment_id": 104,
+    "to_equipment_id": 502,
+    "equipment_path": [
+      104,
+      289,
+      502
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "105|236|105>236",
+    "from_equipment_id": 105,
+    "to_equipment_id": 236,
+    "equipment_path": [
+      105,
+      236
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "105|290|105>236>290",
+    "from_equipment_id": 105,
+    "to_equipment_id": 290,
+    "equipment_path": [
+      105,
+      236,
+      290
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "105|318|105>236>318",
+    "from_equipment_id": 105,
+    "to_equipment_id": 318,
+    "equipment_path": [
+      105,
+      236,
+      318
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "106|450|106>450",
+    "from_equipment_id": 106,
+    "to_equipment_id": 450,
+    "equipment_path": [
+      106,
+      450
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "116|365|116>365",
+    "from_equipment_id": 116,
+    "to_equipment_id": 365,
+    "equipment_path": [
+      116,
+      365
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "117|9|117>9",
+    "from_equipment_id": 117,
+    "to_equipment_id": 9,
+    "equipment_path": [
+      117,
+      9
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "117|128|117>9>276>128",
+    "from_equipment_id": 117,
+    "to_equipment_id": 128,
+    "equipment_path": [
+      117,
+      9,
+      276,
+      128
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "117|276|117>9>276",
+    "from_equipment_id": 117,
+    "to_equipment_id": 276,
+    "equipment_path": [
+      117,
+      9,
+      276
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "117|281|117>9>276>128>281",
+    "from_equipment_id": 117,
+    "to_equipment_id": 281,
+    "equipment_path": [
+      117,
+      9,
+      276,
+      128,
+      281
+    ],
+    "step_count": 4
+  },
+  {
+    "id": "119|310|119>310",
+    "from_equipment_id": 119,
+    "to_equipment_id": 310,
+    "equipment_path": [
+      119,
+      310
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "119|518|119>310>518",
+    "from_equipment_id": 119,
+    "to_equipment_id": 518,
+    "equipment_path": [
+      119,
+      310,
+      518
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "120|121|120>121",
+    "from_equipment_id": 120,
+    "to_equipment_id": 121,
+    "equipment_path": [
+      120,
+      121
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "120|122|120>121>122",
+    "from_equipment_id": 120,
+    "to_equipment_id": 122,
+    "equipment_path": [
+      120,
+      121,
+      122
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "120|130|120>121>130",
+    "from_equipment_id": 120,
+    "to_equipment_id": 130,
+    "equipment_path": [
+      120,
+      121,
+      130
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "120|533|120>121>122>533",
+    "from_equipment_id": 120,
+    "to_equipment_id": 533,
+    "equipment_path": [
+      120,
+      121,
+      122,
+      533
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "121|122|121>122",
+    "from_equipment_id": 121,
+    "to_equipment_id": 122,
+    "equipment_path": [
+      121,
+      122
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "121|130|121>130",
+    "from_equipment_id": 121,
+    "to_equipment_id": 130,
+    "equipment_path": [
+      121,
+      130
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "121|533|121>122>533",
+    "from_equipment_id": 121,
+    "to_equipment_id": 533,
+    "equipment_path": [
+      121,
+      122,
+      533
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "122|533|122>533",
+    "from_equipment_id": 122,
+    "to_equipment_id": 533,
+    "equipment_path": [
+      122,
+      533
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "125|285|125>285",
+    "from_equipment_id": 125,
+    "to_equipment_id": 285,
+    "equipment_path": [
+      125,
+      285
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "128|281|128>281",
+    "from_equipment_id": 128,
+    "to_equipment_id": 281,
+    "equipment_path": [
+      128,
+      281
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "133|137|133>137",
+    "from_equipment_id": 133,
+    "to_equipment_id": 137,
+    "equipment_path": [
+      133,
+      137
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "139|407|139>407",
+    "from_equipment_id": 139,
+    "to_equipment_id": 407,
+    "equipment_path": [
+      139,
+      407
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "142|460|142>460",
+    "from_equipment_id": 142,
+    "to_equipment_id": 460,
+    "equipment_path": [
+      142,
+      460
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "145|241|145>241",
+    "from_equipment_id": 145,
+    "to_equipment_id": 241,
+    "equipment_path": [
+      145,
+      241
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "147|393|147>393",
+    "from_equipment_id": 147,
+    "to_equipment_id": 393,
+    "equipment_path": [
+      147,
+      393
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "147|394|147>393>394",
+    "from_equipment_id": 147,
+    "to_equipment_id": 394,
+    "equipment_path": [
+      147,
+      393,
+      394
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "151|199|151>199",
+    "from_equipment_id": 151,
+    "to_equipment_id": 199,
+    "equipment_path": [
+      151,
+      199
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "158|560|158>560",
+    "from_equipment_id": 158,
+    "to_equipment_id": 560,
+    "equipment_path": [
+      158,
+      560
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "161|183|161>183",
+    "from_equipment_id": 161,
+    "to_equipment_id": 183,
+    "equipment_path": [
+      161,
+      183
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "163|164|163>164",
+    "from_equipment_id": 163,
+    "to_equipment_id": 164,
+    "equipment_path": [
+      163,
+      164
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "163|215|163>164>215",
+    "from_equipment_id": 163,
+    "to_equipment_id": 215,
+    "equipment_path": [
+      163,
+      164,
+      215
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "164|215|164>215",
+    "from_equipment_id": 164,
+    "to_equipment_id": 215,
+    "equipment_path": [
+      164,
+      215
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "165|217|165>217",
+    "from_equipment_id": 165,
+    "to_equipment_id": 217,
+    "equipment_path": [
+      165,
+      217
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "166|167|166>167",
+    "from_equipment_id": 166,
+    "to_equipment_id": 167,
+    "equipment_path": [
+      166,
+      167
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "166|525|166>167>525",
+    "from_equipment_id": 166,
+    "to_equipment_id": 525,
+    "equipment_path": [
+      166,
+      167,
+      525
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "167|525|167>525",
+    "from_equipment_id": 167,
+    "to_equipment_id": 525,
+    "equipment_path": [
+      167,
+      525
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "168|169|168>169",
+    "from_equipment_id": 168,
+    "to_equipment_id": 169,
+    "equipment_path": [
+      168,
+      169
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "168|180|168>169>180",
+    "from_equipment_id": 168,
+    "to_equipment_id": 180,
+    "equipment_path": [
+      168,
+      169,
+      180
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "168|186|168>169>180>186",
+    "from_equipment_id": 168,
+    "to_equipment_id": 186,
+    "equipment_path": [
+      168,
+      169,
+      180,
+      186
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "169|180|169>180",
+    "from_equipment_id": 169,
+    "to_equipment_id": 180,
+    "equipment_path": [
+      169,
+      180
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "169|186|169>180>186",
+    "from_equipment_id": 169,
+    "to_equipment_id": 186,
+    "equipment_path": [
+      169,
+      180,
+      186
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "176|177|176>185>177",
+    "from_equipment_id": 176,
+    "to_equipment_id": 177,
+    "equipment_path": [
+      176,
+      185,
+      177
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "176|185|176>185",
+    "from_equipment_id": 176,
+    "to_equipment_id": 185,
+    "equipment_path": [
+      176,
+      185
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "180|186|180>186",
+    "from_equipment_id": 180,
+    "to_equipment_id": 186,
+    "equipment_path": [
+      180,
+      186
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "181|21|181>21",
+    "from_equipment_id": 181,
+    "to_equipment_id": 21,
+    "equipment_path": [
+      181,
+      21
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "181|60|181>21>60",
+    "from_equipment_id": 181,
+    "to_equipment_id": 60,
+    "equipment_path": [
+      181,
+      21,
+      60
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "181|219|181>21>60>219",
+    "from_equipment_id": 181,
+    "to_equipment_id": 219,
+    "equipment_path": [
+      181,
+      21,
+      60,
+      219
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "182|152|182>152",
+    "from_equipment_id": 182,
+    "to_equipment_id": 152,
+    "equipment_path": [
+      182,
+      152
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "184|189|184>316>189",
+    "from_equipment_id": 184,
+    "to_equipment_id": 189,
+    "equipment_path": [
+      184,
+      316,
+      189
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "184|316|184>316",
+    "from_equipment_id": 184,
+    "to_equipment_id": 316,
+    "equipment_path": [
+      184,
+      316
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "185|177|185>177",
+    "from_equipment_id": 185,
+    "to_equipment_id": 177,
+    "equipment_path": [
+      185,
+      177
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "187|504|187>504",
+    "from_equipment_id": 187,
+    "to_equipment_id": 504,
+    "equipment_path": [
+      187,
+      504
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "190|192|190>192",
+    "from_equipment_id": 190,
+    "to_equipment_id": 192,
+    "equipment_path": [
+      190,
+      192
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "195|419|195>419",
+    "from_equipment_id": 195,
+    "to_equipment_id": 419,
+    "equipment_path": [
+      195,
+      419
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "195|420|195>419>420",
+    "from_equipment_id": 195,
+    "to_equipment_id": 420,
+    "equipment_path": [
+      195,
+      419,
+      420
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "195|421|195>419>420>421",
+    "from_equipment_id": 195,
+    "to_equipment_id": 421,
+    "equipment_path": [
+      195,
+      419,
+      420,
+      421
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "196|256|196>256",
+    "from_equipment_id": 196,
+    "to_equipment_id": 256,
+    "equipment_path": [
+      196,
+      256
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "197|198|197>198",
+    "from_equipment_id": 197,
+    "to_equipment_id": 198,
+    "equipment_path": [
+      197,
+      198
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "197|205|197>198>205",
+    "from_equipment_id": 197,
+    "to_equipment_id": 205,
+    "equipment_path": [
+      197,
+      198,
+      205
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "197|206|197>198>205>206",
+    "from_equipment_id": 197,
+    "to_equipment_id": 206,
+    "equipment_path": [
+      197,
+      198,
+      205,
+      206
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "198|205|198>205",
+    "from_equipment_id": 198,
+    "to_equipment_id": 205,
+    "equipment_path": [
+      198,
+      205
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "198|206|198>205>206",
+    "from_equipment_id": 198,
+    "to_equipment_id": 206,
+    "equipment_path": [
+      198,
+      205,
+      206
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "201|202|201>202",
+    "from_equipment_id": 201,
+    "to_equipment_id": 202,
+    "equipment_path": [
+      201,
+      202
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "201|263|201>202>263",
+    "from_equipment_id": 201,
+    "to_equipment_id": 263,
+    "equipment_path": [
+      201,
+      202,
+      263
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "202|263|202>263",
+    "from_equipment_id": 202,
+    "to_equipment_id": 263,
+    "equipment_path": [
+      202,
+      263
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "205|206|205>206",
+    "from_equipment_id": 205,
+    "to_equipment_id": 206,
+    "equipment_path": [
+      205,
+      206
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "210|211|210>211",
+    "from_equipment_id": 210,
+    "to_equipment_id": 211,
+    "equipment_path": [
+      210,
+      211
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "221|222|221>222",
+    "from_equipment_id": 221,
+    "to_equipment_id": 222,
+    "equipment_path": [
+      221,
+      222
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "226|227|226>227",
+    "from_equipment_id": 226,
+    "to_equipment_id": 227,
+    "equipment_path": [
+      226,
+      227
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "229|379|229>379",
+    "from_equipment_id": 229,
+    "to_equipment_id": 379,
+    "equipment_path": [
+      229,
+      379
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "229|572|229>379>572",
+    "from_equipment_id": 229,
+    "to_equipment_id": 572,
+    "equipment_path": [
+      229,
+      379,
+      572
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "231|232|231>232",
+    "from_equipment_id": 231,
+    "to_equipment_id": 232,
+    "equipment_path": [
+      231,
+      232
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "233|473|233>473",
+    "from_equipment_id": 233,
+    "to_equipment_id": 473,
+    "equipment_path": [
+      233,
+      473
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "233|474|233>473>474",
+    "from_equipment_id": 233,
+    "to_equipment_id": 474,
+    "equipment_path": [
+      233,
+      473,
+      474
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "234|235|234>235",
+    "from_equipment_id": 234,
+    "to_equipment_id": 235,
+    "equipment_path": [
+      234,
+      235
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "234|463|234>463",
+    "from_equipment_id": 234,
+    "to_equipment_id": 463,
+    "equipment_path": [
+      234,
+      463
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "235|234|235>234",
+    "from_equipment_id": 235,
+    "to_equipment_id": 234,
+    "equipment_path": [
+      235,
+      234
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "235|463|235>234>463",
+    "from_equipment_id": 235,
+    "to_equipment_id": 463,
+    "equipment_path": [
+      235,
+      234,
+      463
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "236|290|236>290",
+    "from_equipment_id": 236,
+    "to_equipment_id": 290,
+    "equipment_path": [
+      236,
+      290
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "236|318|236>318",
+    "from_equipment_id": 236,
+    "to_equipment_id": 318,
+    "equipment_path": [
+      236,
+      318
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "237|322|237>322",
+    "from_equipment_id": 237,
+    "to_equipment_id": 322,
+    "equipment_path": [
+      237,
+      322
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "237|490|237>322>490",
+    "from_equipment_id": 237,
+    "to_equipment_id": 490,
+    "equipment_path": [
+      237,
+      322,
+      490
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "242|243|242>243",
+    "from_equipment_id": 242,
+    "to_equipment_id": 243,
+    "equipment_path": [
+      242,
+      243
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "245|246|245>246",
+    "from_equipment_id": 245,
+    "to_equipment_id": 246,
+    "equipment_path": [
+      245,
+      246
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "245|468|245>246>468",
+    "from_equipment_id": 245,
+    "to_equipment_id": 468,
+    "equipment_path": [
+      245,
+      246,
+      468
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "246|468|246>468",
+    "from_equipment_id": 246,
+    "to_equipment_id": 468,
+    "equipment_path": [
+      246,
+      468
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "249|423|249>423",
+    "from_equipment_id": 249,
+    "to_equipment_id": 423,
+    "equipment_path": [
+      249,
+      423
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "250|251|250>251",
+    "from_equipment_id": 250,
+    "to_equipment_id": 251,
+    "equipment_path": [
+      250,
+      251
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "250|252|250>251>252",
+    "from_equipment_id": 250,
+    "to_equipment_id": 252,
+    "equipment_path": [
+      250,
+      251,
+      252
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "251|252|251>252",
+    "from_equipment_id": 251,
+    "to_equipment_id": 252,
+    "equipment_path": [
+      251,
+      252
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "260|261|260>261",
+    "from_equipment_id": 260,
+    "to_equipment_id": 261,
+    "equipment_path": [
+      260,
+      261
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "266|267|266>267",
+    "from_equipment_id": 266,
+    "to_equipment_id": 267,
+    "equipment_path": [
+      266,
+      267
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "266|470|266>470",
+    "from_equipment_id": 266,
+    "to_equipment_id": 470,
+    "equipment_path": [
+      266,
+      470
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "266|529|266>470>529",
+    "from_equipment_id": 266,
+    "to_equipment_id": 529,
+    "equipment_path": [
+      266,
+      470,
+      529
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "276|128|276>128",
+    "from_equipment_id": 276,
+    "to_equipment_id": 128,
+    "equipment_path": [
+      276,
+      128
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "276|281|276>128>281",
+    "from_equipment_id": 276,
+    "to_equipment_id": 281,
+    "equipment_path": [
+      276,
+      128,
+      281
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "277|233|277>233",
+    "from_equipment_id": 277,
+    "to_equipment_id": 233,
+    "equipment_path": [
+      277,
+      233
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "277|473|277>233>473",
+    "from_equipment_id": 277,
+    "to_equipment_id": 473,
+    "equipment_path": [
+      277,
+      233,
+      473
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "277|474|277>233>473>474",
+    "from_equipment_id": 277,
+    "to_equipment_id": 474,
+    "equipment_path": [
+      277,
+      233,
+      473,
+      474
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "278|279|278>279",
+    "from_equipment_id": 278,
+    "to_equipment_id": 279,
+    "equipment_path": [
+      278,
+      279
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "284|308|284>313>308",
+    "from_equipment_id": 284,
+    "to_equipment_id": 308,
+    "equipment_path": [
+      284,
+      313,
+      308
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "284|313|284>313",
+    "from_equipment_id": 284,
+    "to_equipment_id": 313,
+    "equipment_path": [
+      284,
+      313
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "289|502|289>502",
+    "from_equipment_id": 289,
+    "to_equipment_id": 502,
+    "equipment_path": [
+      289,
+      502
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "294|295|294>295",
+    "from_equipment_id": 294,
+    "to_equipment_id": 295,
+    "equipment_path": [
+      294,
+      295
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "294|455|294>455",
+    "from_equipment_id": 294,
+    "to_equipment_id": 455,
+    "equipment_path": [
+      294,
+      455
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "297|294|297>294",
+    "from_equipment_id": 297,
+    "to_equipment_id": 294,
+    "equipment_path": [
+      297,
+      294
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "297|295|297>294>295",
+    "from_equipment_id": 297,
+    "to_equipment_id": 295,
+    "equipment_path": [
+      297,
+      294,
+      295
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "297|455|297>294>455",
+    "from_equipment_id": 297,
+    "to_equipment_id": 455,
+    "equipment_path": [
+      297,
+      294,
+      455
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "298|299|298>299",
+    "from_equipment_id": 298,
+    "to_equipment_id": 299,
+    "equipment_path": [
+      298,
+      299
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "298|300|298>299>300",
+    "from_equipment_id": 298,
+    "to_equipment_id": 300,
+    "equipment_path": [
+      298,
+      299,
+      300
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "299|300|299>300",
+    "from_equipment_id": 299,
+    "to_equipment_id": 300,
+    "equipment_path": [
+      299,
+      300
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "304|368|304>368",
+    "from_equipment_id": 304,
+    "to_equipment_id": 368,
+    "equipment_path": [
+      304,
+      368
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "310|518|310>518",
+    "from_equipment_id": 310,
+    "to_equipment_id": 518,
+    "equipment_path": [
+      310,
+      518
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "313|308|313>308",
+    "from_equipment_id": 313,
+    "to_equipment_id": 308,
+    "equipment_path": [
+      313,
+      308
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "314|376|314>376",
+    "from_equipment_id": 314,
+    "to_equipment_id": 376,
+    "equipment_path": [
+      314,
+      376
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "315|456|315>456",
+    "from_equipment_id": 315,
+    "to_equipment_id": 456,
+    "equipment_path": [
+      315,
+      456
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "316|189|316>189",
+    "from_equipment_id": 316,
+    "to_equipment_id": 189,
+    "equipment_path": [
+      316,
+      189
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "322|490|322>490",
+    "from_equipment_id": 322,
+    "to_equipment_id": 490,
+    "equipment_path": [
+      322,
+      490
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "324|325|324>325",
+    "from_equipment_id": 324,
+    "to_equipment_id": 325,
+    "equipment_path": [
+      324,
+      325
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "324|326|324>325>326",
+    "from_equipment_id": 324,
+    "to_equipment_id": 326,
+    "equipment_path": [
+      324,
+      325,
+      326
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "324|327|324>325>326>327",
+    "from_equipment_id": 324,
+    "to_equipment_id": 327,
+    "equipment_path": [
+      324,
+      325,
+      326,
+      327
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "325|326|325>326",
+    "from_equipment_id": 325,
+    "to_equipment_id": 326,
+    "equipment_path": [
+      325,
+      326
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "325|327|325>326>327",
+    "from_equipment_id": 325,
+    "to_equipment_id": 327,
+    "equipment_path": [
+      325,
+      326,
+      327
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "326|327|326>327",
+    "from_equipment_id": 326,
+    "to_equipment_id": 327,
+    "equipment_path": [
+      326,
+      327
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "328|329|328>329",
+    "from_equipment_id": 328,
+    "to_equipment_id": 329,
+    "equipment_path": [
+      328,
+      329
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "330|331|330>331",
+    "from_equipment_id": 330,
+    "to_equipment_id": 331,
+    "equipment_path": [
+      330,
+      331
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "330|332|330>331>332",
+    "from_equipment_id": 330,
+    "to_equipment_id": 332,
+    "equipment_path": [
+      330,
+      331,
+      332
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "331|332|331>332",
+    "from_equipment_id": 331,
+    "to_equipment_id": 332,
+    "equipment_path": [
+      331,
+      332
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "340|341|340>341",
+    "from_equipment_id": 340,
+    "to_equipment_id": 341,
+    "equipment_path": [
+      340,
+      341
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "344|373|344>373",
+    "from_equipment_id": 344,
+    "to_equipment_id": 373,
+    "equipment_path": [
+      344,
+      373
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "346|347|346>347",
+    "from_equipment_id": 346,
+    "to_equipment_id": 347,
+    "equipment_path": [
+      346,
+      347
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "348|349|348>349",
+    "from_equipment_id": 348,
+    "to_equipment_id": 349,
+    "equipment_path": [
+      348,
+      349
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "356|357|356>357",
+    "from_equipment_id": 356,
+    "to_equipment_id": 357,
+    "equipment_path": [
+      356,
+      357
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "367|370|367>370",
+    "from_equipment_id": 367,
+    "to_equipment_id": 370,
+    "equipment_path": [
+      367,
+      370
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "379|572|379>572",
+    "from_equipment_id": 379,
+    "to_equipment_id": 572,
+    "equipment_path": [
+      379,
+      572
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "381|385|381>385",
+    "from_equipment_id": 381,
+    "to_equipment_id": 385,
+    "equipment_path": [
+      381,
+      385
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "382|509|382>509",
+    "from_equipment_id": 382,
+    "to_equipment_id": 509,
+    "equipment_path": [
+      382,
+      509
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "386|387|386>387",
+    "from_equipment_id": 386,
+    "to_equipment_id": 387,
+    "equipment_path": [
+      386,
+      387
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "391|392|391>392",
+    "from_equipment_id": 391,
+    "to_equipment_id": 392,
+    "equipment_path": [
+      391,
+      392
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "393|394|393>394",
+    "from_equipment_id": 393,
+    "to_equipment_id": 394,
+    "equipment_path": [
+      393,
+      394
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "401|405|401>405",
+    "from_equipment_id": 401,
+    "to_equipment_id": 405,
+    "equipment_path": [
+      401,
+      405
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "403|404|403>404",
+    "from_equipment_id": 403,
+    "to_equipment_id": 404,
+    "equipment_path": [
+      403,
+      404
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "414|415|414>415",
+    "from_equipment_id": 414,
+    "to_equipment_id": 415,
+    "equipment_path": [
+      414,
+      415
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "414|539|414>539",
+    "from_equipment_id": 414,
+    "to_equipment_id": 539,
+    "equipment_path": [
+      414,
+      539
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "419|420|419>420",
+    "from_equipment_id": 419,
+    "to_equipment_id": 420,
+    "equipment_path": [
+      419,
+      420
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "419|421|419>420>421",
+    "from_equipment_id": 419,
+    "to_equipment_id": 421,
+    "equipment_path": [
+      419,
+      420,
+      421
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "420|421|420>421",
+    "from_equipment_id": 420,
+    "to_equipment_id": 421,
+    "equipment_path": [
+      420,
+      421
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "424|425|424>425",
+    "from_equipment_id": 424,
+    "to_equipment_id": 425,
+    "equipment_path": [
+      424,
+      425
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "426|428|426>428",
+    "from_equipment_id": 426,
+    "to_equipment_id": 428,
+    "equipment_path": [
+      426,
+      428
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "427|429|427>429",
+    "from_equipment_id": 427,
+    "to_equipment_id": 429,
+    "equipment_path": [
+      427,
+      429
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "431|432|431>432",
+    "from_equipment_id": 431,
+    "to_equipment_id": 432,
+    "equipment_path": [
+      431,
+      432
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "440|441|440>441",
+    "from_equipment_id": 440,
+    "to_equipment_id": 441,
+    "equipment_path": [
+      440,
+      441
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "442|443|442>443",
+    "from_equipment_id": 442,
+    "to_equipment_id": 443,
+    "equipment_path": [
+      442,
+      443
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "445|446|445>446",
+    "from_equipment_id": 445,
+    "to_equipment_id": 446,
+    "equipment_path": [
+      445,
+      446
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "445|452|445>446>452",
+    "from_equipment_id": 445,
+    "to_equipment_id": 452,
+    "equipment_path": [
+      445,
+      446,
+      452
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "445|453|445>446>452>453",
+    "from_equipment_id": 445,
+    "to_equipment_id": 453,
+    "equipment_path": [
+      445,
+      446,
+      452,
+      453
+    ],
+    "step_count": 3
+  },
+  {
+    "id": "446|452|446>452",
+    "from_equipment_id": 446,
+    "to_equipment_id": 452,
+    "equipment_path": [
+      446,
+      452
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "446|453|446>452>453",
+    "from_equipment_id": 446,
+    "to_equipment_id": 453,
+    "equipment_path": [
+      446,
+      452,
+      453
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "452|453|452>453",
+    "from_equipment_id": 452,
+    "to_equipment_id": 453,
+    "equipment_path": [
+      452,
+      453
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "470|529|470>529",
+    "from_equipment_id": 470,
+    "to_equipment_id": 529,
+    "equipment_path": [
+      470,
+      529
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "473|474|473>474",
+    "from_equipment_id": 473,
+    "to_equipment_id": 474,
+    "equipment_path": [
+      473,
+      474
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "486|487|486>487",
+    "from_equipment_id": 486,
+    "to_equipment_id": 487,
+    "equipment_path": [
+      486,
+      487
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "511|512|511>512",
+    "from_equipment_id": 511,
+    "to_equipment_id": 512,
+    "equipment_path": [
+      511,
+      512
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "522|523|522>523",
+    "from_equipment_id": 522,
+    "to_equipment_id": 523,
+    "equipment_path": [
+      522,
+      523
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "534|535|534>535",
+    "from_equipment_id": 534,
+    "to_equipment_id": 535,
+    "equipment_path": [
+      534,
+      535
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "536|537|536>537",
+    "from_equipment_id": 536,
+    "to_equipment_id": 537,
+    "equipment_path": [
+      536,
+      537
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "541|544|541>544",
+    "from_equipment_id": 541,
+    "to_equipment_id": 544,
+    "equipment_path": [
+      541,
+      544
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "550|551|550>551",
+    "from_equipment_id": 550,
+    "to_equipment_id": 551,
+    "equipment_path": [
+      550,
+      551
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "550|552|550>551>552",
+    "from_equipment_id": 550,
+    "to_equipment_id": 552,
+    "equipment_path": [
+      550,
+      551,
+      552
+    ],
+    "step_count": 2
+  },
+  {
+    "id": "551|552|551>552",
+    "from_equipment_id": 551,
+    "to_equipment_id": 552,
+    "equipment_path": [
+      551,
+      552
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "553|533|553>533",
+    "from_equipment_id": 553,
+    "to_equipment_id": 533,
+    "equipment_path": [
+      553,
+      533
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "573|574|573>574",
+    "from_equipment_id": 573,
+    "to_equipment_id": 574,
+    "equipment_path": [
+      573,
+      574
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "585|586|585>586",
+    "from_equipment_id": 585,
+    "to_equipment_id": 586,
+    "equipment_path": [
+      585,
+      586
+    ],
+    "step_count": 1
+  }
+]

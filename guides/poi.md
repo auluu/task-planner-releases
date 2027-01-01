@@ -2,12 +2,18 @@
 
 插件从 poi 读取任务、当前舰队和持有舰装。你仍在游戏里接任务、配队、出击和领奖。
 
-## 安装和第一次读取
+## 安装改修规划
 
-1. 下载 [poi-plugin-task-planner.zip](https://github.com/auluu/task-planner-releases/releases/latest/download/poi-plugin-task-planner.zip)。回到母港后退出 poi，解压安装包。
+打开 poi 的「设置 → 扩展程序（插件）」，在「输入插件的包名」中填入 `poi-plugin-kai-planner`，点击「安装」或按回车。输入框只填包名，安装后启用「改修规划」。可在「今日改修」查看当日可改修装备，缺少可开发的装备时点击「开发公式 ↗」，在外部计算器里手动选择装备。
+
+## 手动安装出击任务规划和第一次读取
+
+出击任务规划的历史版 v0.29.0 通过 ZIP 安装，暂未发布到 npm。兼容的公共资料仍可更新。
+
+1. 下载 [poi-plugin-task-planner.zip](https://github.com/auluu/task-planner-releases/releases/download/v0.29.0/poi-plugin-task-planner.zip)。回到母港后退出 poi，解压安装包。
 2. 将里面的 `poi-plugin-task-planner` 文件夹放入 poi 用户目录下的 `plugins-extra/node_modules/`。Windows 默认可在资源管理器地址栏输入 `%APPDATA%\poi`。缺少的目录可自行创建。
 3. 检查 `plugins-extra/node_modules/poi-plugin-task-planner/package.json` 存在，避免多套一层文件夹。若已用其他方式安装，只保留一份。
-4. 启动 poi，在插件设置启用「出击任务规划」。进入母港后打开游戏任务列表的「全部」并翻完各页，等「任务资料读取不齐全」提示消失。
+4. 启动 poi，在「设置 → 扩展程序（插件）」中启用「出击任务规划」。进入母港后打开游戏任务列表的「全部」并翻完各页，等「任务资料读取不齐全」提示消失。
 
 ## 这次出击可以一起接什么
 
@@ -26,4 +32,4 @@
 
 ## 保存和更新
 
-「编队管理」可另存个人编队和多套配装，按游戏账号保存在本机。看到「资料待启用」时先保存草稿，回港后重载插件。手动安装的版本需要升级程序时，退出 poi，将旧插件移到扫描目录外，再按安装路径放入新版。保留用户目录下独立的 `poi-plugin-task-planner/` 存档目录。
+「编队管理」可另存个人编队和多套配装，按游戏账号保存在本机。看到「资料待启用」时先保存草稿，回港后重载插件。从更早的版本升级至 v0.29.0 时，退出 poi，将旧插件移到扫描目录外，再按安装路径放入 v0.29.0。保留用户目录下独立的 `poi-plugin-task-planner/` 存档目录。

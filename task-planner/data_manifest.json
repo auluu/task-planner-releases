@@ -1,9 +1,9 @@
 {
-  "manifest_revision": 14,
-  "release_id": 8,
-  "data_version": "2026.12.31.8",
-  "updated_at": "2027-01-01T17:15:52.692Z",
-  "summary": "Chrome / Edge 联合版 v0.30.0（出击 0.30.0，改修 1.0.27）",
+  "manifest_revision": 16,
+  "release_id": 9,
+  "data_version": "2027.01.02.9",
+  "updated_at": "2027-01-01T21:21:26.716Z",
+  "summary": "Chrome / Edge 联合版 v0.30.1（出击 0.30.1，改修 1.0.28），更新出击资料 2027.01.02.9（任务 6 项，海图 10 张）",
   "schema_version": 2,
   "parser_version": "snapshot-2",
   "version_complete": true,
@@ -22,7 +22,7 @@
       "available": true
     },
     "chromium": {
-      "version": "0.30.0",
+      "version": "0.30.1",
       "available": true
     }
   },
@@ -34,21 +34,21 @@
     "limited-events-v1"
   ],
   "sources": {
-    "quests": "2026/12/24/01",
+    "quests": "2027/01/02/05",
     "maps": "2026/07/28/02",
     "branches": "2026-12-31",
     "selector": "2026/08/21/03"
   },
   "files": {
     "public-data.json": {
-      "bytes": 641838,
-      "sha256": "5c31d857aec864e2124893d2f796f11b54034c75f45060b738ff2e2f04d41a9f"
+      "bytes": 651913,
+      "sha256": "11d0883d35891f64970d5f556bd974b0adef7da9365a2f9a9853bed868c16851"
     },
     "questRefs.json": {
-      "bytes": 6713,
-      "sha256": "17dec45a2d3ea8d334d14d97fee1225b92acee67b5c36962552dc39c716213a2"
+      "bytes": 6843,
+      "sha256": "cd8a72b5cd252f6ba9b0a87a7eb0f4e0a570287e8ec854f15e506569e7d3e3f7"
     }
   },
   "program_sha256": "10b52b9b7349599c848c2fc10aa71678aa551dba17ae8ea5f0202e285d8299c9",
-  "chromium_sha256": "98ff4a5a364a0fac8197b5b6d9065455c4e5cdd2d8ea32f26c1b7f26b88a6801"
+  "chromium_sha256": "e972f89b43a5e97c4819364cc05ad36d7f37847d951915341ade319474517cd1"
 }

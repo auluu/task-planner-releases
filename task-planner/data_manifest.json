@@ -1,28 +1,28 @@
 {
-  "manifest_revision": 12,
+  "manifest_revision": 13,
   "release_id": 8,
   "data_version": "2026.12.31.8",
-  "updated_at": "2026-12-31T14:17:18.107Z",
-  "summary": "更新 HTML、poi、Chrome / Edge v0.28.1，更新资料 2026.12.31.8（任务 0 项，海图 1 张）",
+  "updated_at": "2027-01-01T13:14:03.086Z",
+  "summary": "出击任务规划 poi v0.29.0、Chrome / Edge 联合版 v0.29.0（出击 0.29.0，改修 1.0.26）",
   "schema_version": 2,
   "parser_version": "snapshot-2",
   "version_complete": true,
   "min_client": {
-    "html": "0.28.0",
+    "html": null,
     "poi": "0.28.0",
     "chromium": "0.28.0"
   },
   "client_releases": {
     "html": {
       "version": "0.28.1",
-      "available": true
+      "available": false
     },
     "poi": {
-      "version": "0.28.1",
+      "version": "0.29.0",
       "available": true
     },
     "chromium": {
-      "version": "0.28.1",
+      "version": "0.29.0",
       "available": true
     }
   },
@@ -49,5 +49,6 @@
       "sha256": "17dec45a2d3ea8d334d14d97fee1225b92acee67b5c36962552dc39c716213a2"
     }
   },
-  "program_sha256": "4f619005f737c71ce2fe6df50c0c836c37a816a76fa05be54f1c633027cc3724"
+  "program_sha256": "10b52b9b7349599c848c2fc10aa71678aa551dba17ae8ea5f0202e285d8299c9",
+  "chromium_sha256": "8b41da7201b2213a7d087603e2321af113d6e4010fcf962bfc34428c4e6b331c"
 }

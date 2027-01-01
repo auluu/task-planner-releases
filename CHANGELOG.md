@@ -1,5 +1,6 @@
 # 发布历史
 
+- 2027-01-01　出击任务规划 poi v0.29.0、Chrome / Edge 联合版 v0.29.0（出击 0.29.0，改修 1.0.26），更新改修资料 2026.12.25 · [下载整包与校验文件](https://github.com/auluu/task-planner-releases/releases/tag/v0.29.0)
 - 2026-12-31　更新 HTML、poi、Chrome / Edge v0.28.1，更新资料 2026.12.31.8（任务 0 项，海图 1 张） · [下载整包与校验文件](https://github.com/auluu/task-planner-releases/releases/tag/v0.28.1)
 - 2026-12-29　更新 HTML、poi、Chrome / Edge v0.28.0，更新资料 2026.12.29.7（任务 16 项，海图 20 张） · [下载整包与校验文件](https://github.com/auluu/task-planner-releases/releases/tag/v0.28.0)
 - 2026-12-28　更新 HTML、poi、Chrome / Edge v0.27.1 · [下载整包与校验文件](https://github.com/auluu/task-planner-releases/releases/tag/v0.27.1)

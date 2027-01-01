@@ -1,10 +1,12 @@
+> HTML 本地版已归档，最后发布版本为 v0.28.1。以下保留当时的使用说明。
+
 # HTML 本地版使用指南
 
 适合想直接查地图、自己记进度的玩家。无需安装扩展或登录游戏。舰娘和装备按全图鉴提供，请按自己的持有情况选用。
 
 ## 第一次使用
 
-1. 下载 [sortie-atlas.zip](https://github.com/auluu/task-planner-releases/releases/latest/download/sortie-atlas.zip)，解压到固定目录。用 Chrome 或 Edge 打开 `sortie-atlas.html`。
+1. 下载 [sortie-atlas.zip](https://github.com/auluu/task-planner-releases/releases/download/v0.28.1/sortie-atlas.zip)，解压到固定目录。用 Chrome 或 Edge 打开 `sortie-atlas.html`。
 2. 可以先用示例任务试一遍。要建立自己的记录，点「从空白开始」。
 3. 在「出击规划」里搜编号、任务名或地图，手动标记可接取、已接取等状态。勾选想一起安排的任务，仍需在游戏里实际接取。
 

@@ -1,9 +1,9 @@
 {
-  "manifest_revision": 17,
+  "manifest_revision": 18,
   "release_id": 9,
   "data_version": "2027.01.02.9",
-  "updated_at": "2027-01-02T10:49:13.411Z",
-  "summary": "Chrome / Edge 联合版 v0.30.2（出击 0.30.2，改修 1.0.28）",
+  "updated_at": "2027-01-02T11:34:35.285Z",
+  "summary": "Chrome / Edge 联合版 v0.30.3（出击 0.30.2，改修 1.0.28）",
   "schema_version": 2,
   "parser_version": "snapshot-2",
   "version_complete": true,
@@ -22,7 +22,7 @@
       "available": true
     },
     "chromium": {
-      "version": "0.30.2",
+      "version": "0.30.3",
       "available": true
     }
   },
@@ -50,5 +50,5 @@
     }
   },
   "program_sha256": "10b52b9b7349599c848c2fc10aa71678aa551dba17ae8ea5f0202e285d8299c9",
-  "chromium_sha256": "0055983f4c958dbbd04d48e379ac3a2ead69625006958cb055b4ddaa3f27a15c"
+  "chromium_sha256": "f3f95d03753c3ed1ea67ec89ede81285a5dad7d554525f20f40fbab45a51d8e9"
 }

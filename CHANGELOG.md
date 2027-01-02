@@ -1,5 +1,6 @@
 # 发布历史
 
+- 2027-01-02　Chrome / Edge 联合版 v0.30.3（出击 0.30.2，改修 1.0.28） · [浏览器扩展与校验文件](https://github.com/auluu/task-planner-releases/releases/tag/v0.30.3)
 - 2027-01-02　Chrome / Edge 联合版 v0.30.2（出击 0.30.2，改修 1.0.28） · [浏览器扩展与校验文件](https://github.com/auluu/task-planner-releases/releases/tag/v0.30.2)
 - 2027-01-02　Chrome / Edge 联合版 v0.30.1（出击 0.30.1，改修 1.0.28），更新出击资料 2027.01.02.9（任务 6 项，海图 10 张） · [浏览器扩展与校验文件](https://github.com/auluu/task-planner-releases/releases/tag/v0.30.1)
 - 2027-01-02　Chrome / Edge 联合版 v0.30.0（出击 0.30.0，改修 1.0.27），更新改修资料 2027.1.2 · [浏览器扩展与校验文件](https://github.com/auluu/task-planner-releases/releases/tag/v0.30.0)

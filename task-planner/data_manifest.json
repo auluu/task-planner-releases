@@ -1,9 +1,9 @@
 {
-  "manifest_revision": 16,
+  "manifest_revision": 17,
   "release_id": 9,
   "data_version": "2027.01.02.9",
-  "updated_at": "2027-01-01T21:21:26.716Z",
-  "summary": "Chrome / Edge 联合版 v0.30.1（出击 0.30.1，改修 1.0.28），更新出击资料 2027.01.02.9（任务 6 项，海图 10 张）",
+  "updated_at": "2027-01-02T10:49:13.411Z",
+  "summary": "Chrome / Edge 联合版 v0.30.2（出击 0.30.2，改修 1.0.28）",
   "schema_version": 2,
   "parser_version": "snapshot-2",
   "version_complete": true,
@@ -22,7 +22,7 @@
       "available": true
     },
     "chromium": {
-      "version": "0.30.1",
+      "version": "0.30.2",
       "available": true
     }
   },
@@ -50,5 +50,5 @@
     }
   },
   "program_sha256": "10b52b9b7349599c848c2fc10aa71678aa551dba17ae8ea5f0202e285d8299c9",
-  "chromium_sha256": "e972f89b43a5e97c4819364cc05ad36d7f37847d951915341ade319474517cd1"
+  "chromium_sha256": "0055983f4c958dbbd04d48e379ac3a2ead69625006958cb055b4ddaa3f27a15c"
 }
